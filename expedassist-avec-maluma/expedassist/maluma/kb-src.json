@@ -1,0 +1,1158 @@
+[
+ {
+  "id": "sortie-checklist",
+  "topic": [
+   "Expédition",
+   "الاستكشاف"
+  ],
+  "fr": {
+   "q": "Que vérifier avant de partir en sortie dans le désert ?",
+   "k": "check-list checklist liste sortie raid départ paquetage sac matériel vérifier préparer partir expédition randonnée",
+   "a": "Vérifier : eau en quantité largement supérieure à la durée prévue, vivres salés et sucrés, téléphone et radio chargés avec leur chargeur, GPS ou boussole, balise ou moyen d'alerte, lampe, trousse de secours, couverture de survie, chapeau, lunettes, crème solaire et vêtements couvrants. Avant de partir, prévenir le camp de l'itinéraire et de l'heure de retour prévue, et contrôler que chaque appareil fonctionne vraiment."
+  },
+  "ar": {
+   "q": "ماذا أتحقق منه قبل الخروج في رحلة إلى الصحراء؟",
+   "k": "قائمة تحقق تحضير خروج رحلة حقيبة معدات تجهيز سفر استكشاف",
+   "a": "تحقق من: ماء يفوق بكثير مدة الرحلة، وطعام مالح وحلو، وهاتف ولاسلكي مشحونين مع الشاحن، وجهاز تحديد المواقع أو بوصلة، وجهاز إنذار أو إشارة استغاثة، ومصباح، وحقيبة إسعاف، وبطانية النجاة، وقبعة ونظارات وواقي شمس وملابس ساترة. قبل الانطلاق أخبر المخيم بالمسار وموعد العودة المتوقع، وتأكد أن كل جهاز يعمل فعلا."
+  },
+  "intent": "info",
+  "en": {
+   "q": "What should I check before heading out into the desert?",
+   "k": "checklist check list outing trip raid departure pack packing backpack gear equipment prepare leaving expedition hike",
+   "a": "Check: water well beyond the planned duration, salty and sweet food, phone and radio charged with their charger, GPS or compass, a beacon or other way to call for help, a torch, a first-aid kit, a survival blanket, a hat, sunglasses, sunscreen and covering clothes. Before leaving, tell the camp your route and expected return time, and make sure every device really works."
+  }
+ },
+ {
+  "id": "deshydratation",
+  "topic": [
+   "Expédition",
+   "الاستكشاف"
+  ],
+  "fr": {
+   "q": "Comment reconnaître et traiter la déshydratation ?",
+   "k": "déshydratation deshydratation soif sec bouche urine foncée fatigue crampes boire eau hydratation sel déshydraté déshydratée assoiffé",
+   "a": "Signes : soif, bouche sèche, urine foncée et rare, maux de tête, fatigue, crampes. Boire régulièrement par petites gorgées sans attendre la soif, se mettre à l'ombre et se reposer. Manger un aliment salé avec l'eau. Une urine claire est un bon repère. Si la personne est confuse, vomit, ne peut plus boire ou s'évanouit, c'est une urgence : demander de l'aide immédiatement."
+  },
+  "ar": {
+   "q": "كيف أعرف الجفاف وأعالجه؟",
+   "k": "جفاف عطش فم جاف بول داكن تعب تشنج شرب ماء ملح ترطيب مجفف عطشان",
+   "a": "العلامات: عطش وجفاف الفم وبول داكن وقليل وصداع وتعب وتشنجات. اشرب بانتظام بجرعات صغيرة دون انتظار العطش، واجلس في الظل وارتح. تناول طعاما مالحا مع الماء. البول الصافي علامة جيدة. إذا كان الشخص مرتبكا أو يتقيأ أو لا يستطيع الشرب أو أغمي عليه فهذه حالة طارئة: اطلب المساعدة فورا."
+  },
+  "intent": "info",
+  "en": {
+   "q": "How do I recognize and treat dehydration?",
+   "k": "dehydration dehydrated thirst thirsty dry mouth dark urine tired cramps drink water hydration salt",
+   "a": "Signs: thirst, dry mouth, dark and scarce urine, headache, tiredness, cramps. Drink regularly in small sips without waiting to be thirsty, move into the shade and rest. Eat something salty with the water. Clear urine is a good guide. If the person is confused, vomiting, cannot drink or faints, it is an emergency: get help immediately."
+  }
+ },
+ {
+  "id": "chaleur-signes",
+  "topic": [
+   "Expédition",
+   "الاستكشاف"
+  ],
+  "fr": {
+   "q": "Quels sont les signes d'alerte du coup de chaleur ?",
+   "k": "signes symptômes coup de chaleur alerte chaleur vigilance malaise température corps confusion maux de tête nausées peau chaude",
+   "a": "Signes qui doivent alerter : maux de tête, vertiges, nausées, grande fatigue, crampes, peau très chaude et rouge, arrêt de la transpiration, pouls rapide, confusion ou comportement bizarre. Dès les premiers signes : s'arrêter, se mettre à l'ombre, se rafraîchir et boire. Si la confusion apparaît ou si la personne perd connaissance, c'est une urgence : refroidir tout de suite et appeler les secours."
+  },
+  "ar": {
+   "q": "ما علامات الإنذار لضربة الشمس؟",
+   "k": "علامات أعراض ضربة شمس إنذار حرارة دوخة غثيان جلد ساخن ارتباك صداع",
+   "a": "علامات يجب الانتباه لها: صداع ودوخة وغثيان وتعب شديد وتشنجات وجلد ساخن جدا ومحمر وتوقف التعرق ونبض سريع وارتباك أو سلوك غريب. عند أولى العلامات: توقف واجلس في الظل وبرّد جسمك واشرب. إذا ظهر الارتباك أو فقد الوعي فهذه حالة طارئة: برّد الجسم فورا واطلب النجدة."
+  },
+  "intent": "info",
+  "en": {
+   "q": "What are the warning signs of heat stroke?",
+   "k": "signs symptoms heat stroke warning heat vigilance faint body temperature confusion headache nausea hot skin",
+   "a": "Warning signs: headache, dizziness, nausea, great tiredness, cramps, very hot red skin, sweating that stops, fast pulse, confusion or odd behaviour. At the first signs: stop, move into the shade, cool down and drink. If confusion appears or the person passes out, it is an emergency: cool them immediately and call for rescue."
+  }
+ },
+ {
+  "id": "serpent-camp",
+  "topic": [
+   "Expédition",
+   "الاستكشاف"
+  ],
+  "fr": {
+   "q": "Que faire si un serpent est détecté près du camp ?",
+   "k": "serpent détecté camp proche reptile vipère présence éviter danger mordre approcher",
+   "a": "Ne pas approcher et ne pas essayer de le tuer ni de l'attraper. S'éloigner lentement en gardant du recul, prévenir les autres et surveiller où il va. Regarder où l'on pose les mains et les pieds, porter des chaussures fermées et secouer chaussures et vêtements avant de les enfiler. En cas de morsure, immobiliser le membre et demander des secours médicaux immédiatement."
+  },
+  "ar": {
+   "q": "ماذا أفعل إذا اكتُشف ثعبان قرب المخيم؟",
+   "k": "ثعبان أفعى مخيم قريب زاحف وجود خطر تجنب اقتراب",
+   "a": "لا تقترب منه ولا تحاول قتله أو الإمساك به. ابتعد ببطء مع الحفاظ على مسافة وأخبر الآخرين وراقب اتجاهه. انتبه أين تضع يديك وقدميك، وارتدِ حذاء مغلقا وانفض الحذاء والملابس قبل لبسها. عند حدوث لدغة ثبّت العضو المصاب واطلب إسعافا طبيا فورا."
+  },
+  "en": {
+   "q": "What should I do if a snake is spotted near the camp?",
+   "k": "snake spotted detected camp near reptile viper presence avoid danger bite approach",
+   "a": "Do not approach and do not try to kill or catch it. Back away slowly, keeping your distance, warn the others and watch where it goes. Look where you put your hands and feet, wear closed shoes and shake out shoes and clothes before putting them on. After a bite, keep the limb still and get medical help immediately."
+  }
+ },
+ {
+  "id": "tempete-sable",
+  "topic": [
+   "Expédition",
+   "الاستكشاف"
+  ],
+  "fr": {
+   "q": "Que faire en cas de tempête de sable ?",
+   "k": "tempête sable vent poussière désert visibilité abri tourbillon",
+   "a": "S'abriter derrière un véhicule, un rocher ou dans la tente, dos au vent. Couvrir le nez et la bouche avec un tissu humide, protéger les yeux avec des lunettes fermées. Ne pas marcher à l'aveugle : rester sur place, signaler sa position et attendre que la visibilité revienne. Protéger les appareils électroniques dans un sac fermé."
+  },
+  "ar": {
+   "q": "ماذا أفعل أثناء عاصفة رملية؟",
+   "k": "عاصفة رملية رمال ريح غبار صحراء رؤية مأوى",
+   "a": "احتمِ خلف مركبة أو صخرة أو داخل الخيمة وظهرك للريح. غطِّ أنفك وفمك بقماش مبلل واحمِ عينيك بنظارات محكمة. لا تمشِ دون رؤية: ابقَ في مكانك وأعلم الآخرين بموقعك وانتظر حتى تتحسن الرؤية. احفظ الأجهزة الإلكترونية في كيس مغلق."
+  },
+  "en": {
+   "q": "What should I do in a sandstorm?",
+   "k": "sandstorm sand storm wind dust desert visibility shelter whirlwind",
+   "a": "Shelter behind a vehicle, a rock or inside the tent, with your back to the wind. Cover your nose and mouth with a damp cloth and protect your eyes with sealed goggles. Do not walk blind: stay put, signal your position and wait for visibility to return. Keep electronic devices in a closed bag."
+  }
+ },
+ {
+  "id": "orage-oued",
+  "topic": [
+   "Expédition",
+   "الاستكشاف"
+  ],
+  "fr": {
+   "q": "Que faire en cas d'orage ou de pluie dans le désert ?",
+   "k": "orage pluie crue oued lit sec éclair foudre inondation soudaine désert ravin",
+   "a": "S'éloigner des lits de rivière à sec (oueds) et des ravins : une crue peut arriver très vite, même sans pluie sur place. Monter sur un terrain plus haut. En cas d'éclairs, éviter les points hauts et les arbres isolés, s'accroupir loin des objets métalliques. Informer le camp et attendre la fin de l'orage avant de reprendre la route."
+  },
+  "ar": {
+   "q": "ماذا أفعل عند العاصفة الرعدية أو المطر في الصحراء؟",
+   "k": "عاصفة رعدية مطر سيل وادي جاف برق صاعقة فيضان مفاجئ شعاب",
+   "a": "ابتعد عن مجاري الأودية الجافة والوديان الضيقة، فقد يأتي السيل بسرعة حتى دون مطر في مكانك. اصعد إلى أرض أعلى. عند البرق تجنب القمم والأشجار المنفردة وانحنِ بعيدا عن الأجسام المعدنية. أخبر المخيم وانتظر انتهاء العاصفة قبل المتابعة."
+  },
+  "en": {
+   "q": "What should I do in a storm or rain in the desert?",
+   "k": "storm thunderstorm rain flash flood wadi oued dry riverbed lightning ravine desert",
+   "a": "Move away from dry riverbeds (wadis) and ravines: a flood can arrive very fast, even without rain where you are. Go to higher ground. If there is lightning, avoid high points and lone trees and crouch down away from metal objects. Tell the camp and wait for the storm to end before moving on."
+  }
+ },
+ {
+  "id": "perdu",
+  "topic": [
+   "Expédition",
+   "الاستكشاف"
+  ],
+  "fr": {
+   "q": "Que faire si je suis perdu ou désorienté ?",
+   "k": "perdu égaré désorienté orientation position gps boussole retrouver chemin camp retour sortie",
+   "a": "S'arrêter et rester calme, ne pas continuer au hasard. Regarder le GPS ou la dernière position connue, puis revenir par la trace si elle est claire. Sinon, rester à l'ombre près d'un point visible, économiser l'eau et signaler sa position au camp ou aux secours avec ses coordonnées. Faire des signaux visibles (miroir, vêtement vif) si un avion ou un robot est proche."
+  },
+  "ar": {
+   "q": "ماذا أفعل إذا تهت أو فقدت الاتجاه؟",
+   "k": "تائه ضائع فقدت اتجاه توجيه موقع بوصلة عودة طريق مخيم",
+   "a": "توقف وابقَ هادئا ولا تتابع المسير عشوائيا. انظر إلى جهاز تحديد المواقع أو آخر موقع معروف، ثم عد على أثرك إن كان واضحا. وإلا فابقَ في الظل قرب مكان ظاهر ووفّر الماء وأبلغ المخيم أو النجدة بإحداثياتك. أرسل إشارات مرئية (مرآة أو ثوب زاهٍ) إذا اقتربت طائرة أو آلة."
+  },
+  "en": {
+   "q": "What should I do if I am lost or disoriented?",
+   "k": "lost disoriented orientation position gps compass find way camp return outing",
+   "a": "Stop and stay calm, do not keep walking at random. Check the GPS or your last known position, then go back along your tracks if they are clear. Otherwise stay in the shade near a visible spot, save water and report your position to the camp or rescuers with your coordinates. Make visible signals (mirror, bright clothing) if an aircraft or robot is nearby."
+  }
+ },
+ {
+  "id": "secours-position",
+  "topic": [
+   "Expédition",
+   "الاستكشاف"
+  ],
+  "fr": {
+   "q": "Comment appeler les secours et signaler sa position ?",
+   "k": "appeler secours alerte position coordonnées gps balise radio message hélicoptère hélisurface atterrissage signal détresse",
+   "a": "Donner : qui est blessé, ce qui s'est passé, l'état de la personne, et la position exacte (coordonnées GPS ou repère clair). Rester joignable et garder la batterie. Pour un hélicoptère : dégager une zone plane, marquer l'endroit, se tenir à l'écart, ne s'approcher qu'à la demande de l'équipage et protéger yeux et visage du sable soulevé."
+  },
+  "ar": {
+   "q": "كيف أطلب النجدة وأحدد موقعي؟",
+   "k": "طلب نجدة إنذار موقع إحداثيات جهاز تحديد المواقع منارة لاسلكي رسالة مروحية هبوط استغاثة",
+   "a": "أعطِ: من المصاب وماذا حدث وحالته، والموقع بدقة (إحداثيات أو معلم واضح). ابقَ قابلا للاتصال وحافظ على البطارية. للمروحية: جهّز أرضا مستوية وعلّمها وابقَ بعيدا ولا تقترب إلا بطلب الطاقم، واحمِ عينيك ووجهك من الرمل المتطاير."
+  },
+  "en": {
+   "q": "How do I call for help and report my position?",
+   "k": "call rescue help alert position coordinates gps beacon radio message helicopter landing zone distress signal",
+   "a": "Give: who is hurt, what happened, the person's condition, and the exact position (GPS coordinates or a clear landmark). Stay reachable and save your battery. For a helicopter: clear a flat area, mark the spot, stand back, approach only when the crew asks you to, and protect your eyes and face from blown sand."
+  }
+ },
+ {
+  "id": "protection-soleil",
+  "topic": [
+   "Expédition",
+   "الاستكشاف"
+  ],
+  "fr": {
+   "q": "Comment se protéger du soleil dans le désert ?",
+   "k": "soleil protection désert coup de soleil lunettes crème chapeau vêtements yeux peau brûlure uv",
+   "a": "Porter des vêtements amples, clairs et couvrants, un chapeau à large bord ou un foulard, et des lunettes de soleil qui protègent bien. Mettre de la crème solaire sur les zones découvertes et la renouveler. Marcher tôt le matin ou en fin de journée, se reposer à l'ombre aux heures les plus chaudes et boire régulièrement."
+  },
+  "ar": {
+   "q": "كيف أحمي نفسي من الشمس في الصحراء؟",
+   "k": "شمس حماية صحراء حروق شمس نظارات واقي قبعة ملابس عيون جلد أشعة",
+   "a": "ارتدِ ملابس واسعة فاتحة وساترة وقبعة عريضة أو وشاحا ونظارات شمس جيدة الحماية. ضع واقي الشمس على المناطق المكشوفة وجدده. امشِ في الصباح الباكر أو آخر النهار، واسترح في الظل في أشد ساعات الحر واشرب بانتظام."
+  },
+  "intent": "prevention",
+  "en": {
+   "q": "How do I protect myself from the sun in the desert?",
+   "k": "sun protection desert sunburn sunglasses sunscreen hat clothing eyes skin burn uv",
+   "a": "Wear loose, light-coloured, covering clothes, a wide-brimmed hat or scarf, and good sunglasses. Put sunscreen on uncovered skin and reapply it. Walk early in the morning or late in the day, rest in the shade during the hottest hours and drink regularly."
+  }
+ },
+ {
+  "id": "froid-nuit",
+  "topic": [
+   "Expédition",
+   "الاستكشاف"
+  ],
+  "fr": {
+   "q": "Que faire contre le froid la nuit dans le désert ?",
+   "k": "froid nuit désert hypothermie température baisse couverture vêtements chaud frisson",
+   "a": "Dans le désert, les nuits peuvent être très froides. Prévoir des vêtements chauds et une couverture, s'isoler du sol, rester à l'abri du vent et manger et boire chaud si possible. Si la personne grelotte fortement, devient confuse ou très fatiguée, la mettre au chaud, retirer les vêtements mouillés et demander de l'aide."
+  },
+  "ar": {
+   "q": "ماذا أفعل ضد برد الليل في الصحراء؟",
+   "k": "برد ليل صحراء انخفاض حرارة الجسم بطانية ملابس دافئة ارتجاف",
+   "a": "قد تكون ليالي الصحراء شديدة البرودة. جهّز ملابس دافئة وبطانية، وافصل جسمك عن الأرض، وابقَ بعيدا عن الريح، وتناول طعاما وشرابا دافئين إن أمكن. إذا ارتجف الشخص بشدة أو ارتبك أو أنهكه التعب فانقله إلى مكان دافئ وانزع الملابس المبللة واطلب المساعدة."
+  },
+  "en": {
+   "q": "What can I do against the cold at night in the desert?",
+   "k": "cold night desert hypothermia temperature drop blanket warm clothes shivering",
+   "a": "Desert nights can be very cold. Bring warm clothes and a blanket, insulate yourself from the ground, stay out of the wind and have something warm to eat and drink if possible. If someone shivers hard, becomes confused or very tired, move them somewhere warm, remove wet clothes and get help."
+  }
+ },
+ {
+  "id": "vigilance-fatigue",
+  "topic": [
+   "Expédition",
+   "الاستكشاف"
+  ],
+  "fr": {
+   "q": "Comment garder sa vigilance quand on est très fatigué ?",
+   "k": "fatigue vigilance sommeil épuisement concentration somnolence attention pause repos erreur sécurité épuisé épuisée fatigué fatiguée vigilant vigilante",
+   "a": "La fatigue extrême fait faire des erreurs. Faire des pauses régulières, boire et manger à heures fixes, dormir quand c'est possible et noter par écrit les tâches importantes. Utiliser des listes de contrôle pour les opérations critiques et demander à quelqu'un de vérifier. En cas de somnolence, de confusion ou de perte de repères, s'arrêter et prévenir le camp."
+  },
+  "ar": {
+   "q": "كيف أحافظ على يقظتي عندما أكون متعبا جدا؟",
+   "k": "تعب يقظة نوم إرهاق تركيز نعاس انتباه استراحة خطأ سلامة",
+   "a": "التعب الشديد يسبب أخطاء. خذ فترات راحة منتظمة واشرب وكل في أوقات ثابتة ونم كلما أمكن ودوّن المهام المهمة كتابة. استخدم قوائم التحقق في العمليات الحساسة واطلب من شخص آخر المراجعة. عند النعاس أو الارتباك أو فقدان التوجه توقف وأخبر المخيم."
+  },
+  "en": {
+   "q": "How do I stay alert when I am very tired?",
+   "k": "fatigue alert alertness vigilance sleep exhaustion exhausted tired concentration drowsy attention break rest mistake safety",
+   "a": "Extreme tiredness causes mistakes. Take regular breaks, drink and eat at set times, sleep whenever possible and write down important tasks. Use checklists for critical operations and ask someone to double-check. If you feel drowsy, confused or lose your bearings, stop and tell the camp."
+  }
+ },
+ {
+  "id": "energie-solaire",
+  "topic": [
+   "Expédition",
+   "الاستكشاف"
+  ],
+  "fr": {
+   "q": "Comment entretenir les panneaux solaires et garder de l'énergie ?",
+   "k": "panneau solaire énergie entretien nettoyer poussière batterie autonomie éolienne recharge électricité camp",
+   "a": "Dépoussiérer les panneaux avec un chiffon doux ou une brosse quand ils sont froids, sans eau en excès. Vérifier câbles, connexions et état de la batterie. Charger en priorité radio, téléphone et balise, et couper les appareils inutiles. Noter l'autonomie restante avant chaque sortie."
+  },
+  "ar": {
+   "q": "كيف أصون الألواح الشمسية وأحافظ على الطاقة؟",
+   "k": "لوح شمسي طاقة صيانة تنظيف غبار بطارية استقلالية مروحة ريحية شحن كهرباء مخيم",
+   "a": "أزل الغبار عن الألواح بقطعة قماش ناعمة أو فرشاة وهي باردة دون إكثار من الماء. افحص الأسلاك والوصلات وحالة البطارية. اشحن اللاسلكي والهاتف وجهاز الإنذار أولا، وأطفئ الأجهزة غير الضرورية. دوّن الطاقة المتبقية قبل كل خروج."
+  },
+  "en": {
+   "q": "How do I maintain solar panels and save energy?",
+   "k": "solar panel energy maintenance clean dust battery autonomy wind turbine charge electricity camp power",
+   "a": "Dust the panels with a soft cloth or brush when they are cool, without too much water. Check the cables, connections and battery condition. Charge the radio, phone and beacon first and switch off devices you do not need. Note the remaining autonomy before every outing."
+  }
+ },
+ {
+  "id": "diarrhee",
+  "topic": [
+   "Santé",
+   "الصحة"
+  ],
+  "fr": {
+   "q": "Que faire en cas de diarrhée ?",
+   "k": "diarrhée selles liquides déshydratation enfant SRO",
+   "a": "Boire souvent en petites quantités. Préparer une solution de réhydratation orale (SRO) : 1 litre d'eau propre bouillie et refroidie, 6 cuillères à café rases de sucre et 1/2 cuillère à café de sel. Continuer à nourrir l'enfant. Consulter vite un centre de santé s'il y a du sang, une forte fièvre, des vomissements répétés, ou si la personne est très faible ou ne boit plus."
+  },
+  "ar": {
+   "q": "ماذا أفعل عند الإسهال؟",
+   "k": "إسهال جفاف طفل أملاح الإماهة",
+   "a": "اشرب السوائل بكميات صغيرة ومتكررة. حضّر محلول الإماهة: لتر ماء نظيف مغلي ومبرّد مع 6 ملاعق صغيرة سكر ونصف ملعقة صغيرة ملح. واصل إطعام الطفل. راجع المركز الصحي بسرعة إذا ظهر دم في البراز أو حمى شديدة أو قيء متكرر أو ضعف شديد."
+  },
+  "en": {
+   "q": "What should I do for diarrhoea?",
+   "k": "diarrhea diarrhoea loose stools dehydration child ORS oral rehydration",
+   "a": "Drink often in small amounts. Prepare an oral rehydration solution (ORS): 1 litre of clean water that has been boiled and cooled, 6 level teaspoons of sugar and half a teaspoon of salt. Keep feeding the child. See a health centre quickly if there is blood, a high fever, repeated vomiting, or if the person is very weak or cannot drink."
+  }
+ },
+ {
+  "id": "diarrhee-causes",
+  "intent": "cause",
+  "topic": [
+   "Santé",
+   "الصحة"
+  ],
+  "fr": {
+   "q": "Quelles sont les causes de la diarrhée ?",
+   "k": "causes diarrhée pourquoi origine provoque eau sale aliments contaminés microbes virus parasites mains sales",
+   "a": "La diarrhée est le plus souvent causée par des microbes (virus, bactéries, parasites) qui entrent dans le corps par de l'eau ou des aliments contaminés, par des mains sales, des aliments mal cuits ou gardés trop longtemps, ou par le manque de latrines et d'hygiène. Autres causes : intoxication alimentaire, certains médicaments (comme des antibiotiques), intolérance à un aliment. Chez le bébé : eau non propre, biberons mal lavés, aliments introduits trop tôt. Si elle dure plus de 2 jours ou s'il y a du sang, consulter un centre de santé."
+  },
+  "ar": {
+   "q": "ما هي أسباب الإسهال؟",
+   "k": "أسباب إسهال لماذا سبب مياه ملوثة أطعمة جراثيم فيروسات طفيليات أيدي متسخة",
+   "a": "يحدث الإسهال غالبا بسبب جراثيم (فيروسات وبكتيريا وطفيليات) تدخل الجسم عبر ماء أو طعام ملوث أو أيد متسخة أو أطعمة غير مطبوخة جيدا أو محفوظة مدة طويلة، أو بسبب غياب المراحيض والنظافة. ومن الأسباب الأخرى التسمم الغذائي وبعض الأدوية (مثل المضادات الحيوية) وعدم تحمل بعض الأطعمة. وعند الرضّع: ماء غير نظيف أو رضّاعات غير مغسولة جيدا أو إدخال الطعام مبكرا. إذا استمر أكثر من يومين أو ظهر دم فراجع المركز الصحي."
+  },
+  "en": {
+   "q": "What causes diarrhoea?",
+   "k": "causes diarrhea diarrhoea why origin cause dirty water contaminated food germs virus parasites dirty hands",
+   "a": "Diarrhoea is most often caused by germs (viruses, bacteria, parasites) that enter the body through contaminated water or food, dirty hands, undercooked food or food kept too long, or a lack of latrines and hygiene. Other causes: food poisoning, some medicines (such as antibiotics), food intolerance. In babies: unclean water, badly washed bottles, foods introduced too early. If it lasts more than 2 days or there is blood, see a health centre."
+  }
+ },
+ {
+  "id": "diarrhee-prevention",
+  "intent": "prevention",
+  "topic": [
+   "Santé",
+   "الصحة"
+  ],
+  "fr": {
+   "q": "Comment éviter la diarrhée ?",
+   "k": "éviter prévenir prévention protéger diarrhée hygiène eau latrines mouches allaitement vaccin rotavirus",
+   "a": "Se laver les mains au savon avant de manger ou de cuisiner et après les toilettes ; boire de l'eau bouillie ou traitée ; bien cuire les aliments et les couvrir contre les mouches ; laver fruits et légumes à l'eau propre ; utiliser des latrines ; allaiter exclusivement le bébé jusqu'à 6 mois ; faire vacciner les enfants selon le calendrier du centre de santé (le vaccin contre le rotavirus, quand il est proposé, protège d'une cause fréquente de diarrhée grave)."
+  },
+  "ar": {
+   "q": "كيف أتجنب الإسهال؟",
+   "k": "تجنب وقاية الإسهال نظافة ماء مراحيض ذباب رضاعة لقاح",
+   "a": "اغسل يديك بالصابون قبل الأكل أو الطبخ وبعد المرحاض؛ اشرب ماء مغليا أو معالجا؛ اطبخ الطعام جيدا وغطِّه بعيدا عن الذباب؛ اغسل الفواكه والخضر بماء نظيف؛ استعمل المراحيض؛ أرضع الرضيع رضاعة طبيعية حصرية حتى 6 أشهر؛ وطعّم الأطفال حسب جدول المركز الصحي (لقاح الفيروس العجلي، عند توفره، يحمي من سبب شائع للإسهال الشديد)."
+  },
+  "en": {
+   "q": "How can I prevent diarrhoea?",
+   "k": "prevent avoid prevention protect diarrhea diarrhoea hygiene water latrines flies breastfeeding vaccine rotavirus",
+   "a": "Wash hands with soap before eating or cooking and after the toilet; drink boiled or treated water; cook food well and cover it against flies; wash fruit and vegetables in clean water; use latrines; breastfeed exclusively until 6 months; have children vaccinated according to the health centre schedule (the rotavirus vaccine, when offered, protects against a common cause of severe diarrhoea)."
+  }
+ },
+ {
+  "id": "fievre",
+  "topic": [
+   "Santé",
+   "الصحة"
+  ],
+  "fr": {
+   "q": "Que faire en cas de fièvre ?",
+   "k": "fièvre température chaud paludisme palu",
+   "a": "Découvrir la personne, la faire boire, la laisser se reposer. En zone à paludisme, une fièvre doit être testée rapidement dans un centre de santé. Consulter d'urgence pour un bébé de moins de 3 mois, en cas de convulsions, raideur de la nuque, difficulté à respirer ou fièvre qui dure plus de 2 jours."
+  },
+  "ar": {
+   "q": "ماذا أفعل عند الحمى؟",
+   "k": "حمى سخونة حرارة ملاريا",
+   "a": "اخلع الملابس الزائدة، أكثر من السوائل وأرح المريض. في مناطق الملاريا يجب إجراء فحص في المركز الصحي بسرعة. اذهب فورا للطوارئ إذا كان الطفل أقل من 3 أشهر أو ظهرت تشنجات أو تيبّس في الرقبة أو صعوبة في التنفس أو استمرت الحمى أكثر من يومين."
+  },
+  "en": {
+   "q": "What should I do for a fever?",
+   "k": "fever temperature hot malaria",
+   "a": "Uncover the person, give them fluids and let them rest. In malaria areas, a fever should be tested quickly at a health centre. Seek urgent care for a baby under 3 months, convulsions, a stiff neck, difficulty breathing, or a fever lasting more than 2 days."
+  }
+ },
+ {
+  "id": "paludisme",
+  "topic": [
+   "Santé",
+   "الصحة"
+  ],
+  "fr": {
+   "q": "Comment se protéger du paludisme ?",
+   "k": "paludisme palu moustique moustiquaire eau stagnante piqûre",
+   "a": "Dormir chaque nuit sous une moustiquaire imprégnée, vider ou couvrir les eaux stagnantes (seaux, pneus, flaques), porter des vêtements couvrants le soir. Symptômes : fièvre, frissons, maux de tête, courbatures. Au moindre doute, faire un test et se faire soigner au centre de santé : ne pas se soigner seul."
+  },
+  "ar": {
+   "q": "كيف أحمي نفسي من الملاريا؟",
+   "k": "ملاريا بعوض ناموسية مياه راكدة لسعة",
+   "a": "نم كل ليلة تحت ناموسية معالجة، وأفرغ المياه الراكدة أو غطّها (دلاء، إطارات، برك)، وارتدِ ملابس ساترة مساء. الأعراض: حمى وقشعريرة وصداع وآلام في الجسم. عند أي شك أجرِ فحصا وتلقَّ العلاج في المركز الصحي ولا تعالج نفسك بنفسك."
+  },
+  "intent": "info",
+  "en": {
+   "q": "How can I protect myself from malaria?",
+   "k": "malaria mosquito mosquitoes bed net standing water bite",
+   "a": "Sleep every night under a treated bed net, empty or cover standing water (buckets, tyres, puddles) and wear covering clothes in the evening. Symptoms: fever, chills, headache, aches. At the slightest doubt, get tested and treated at a health centre: do not treat yourself."
+  }
+ },
+ {
+  "id": "chaleur",
+  "topic": [
+   "Santé",
+   "الصحة"
+  ],
+  "fr": {
+   "q": "Que faire en cas de coup de chaleur ?",
+   "k": "coup de chaleur insolation canicule soleil malaise vertige",
+   "a": "Mettre la personne à l'ombre ou au frais, lui retirer les vêtements en trop, la rafraîchir avec des linges mouillés et de l'éventail, et lui donner de l'eau par petites gorgées si elle est consciente. Si elle est confuse, très chaude ou perd connaissance, c'est une urgence : appeler ou aller aux secours immédiatement."
+  },
+  "ar": {
+   "q": "ماذا أفعل عند ضربة الشمس؟",
+   "k": "ضربة شمس حر دوخة إغماء حرارة",
+   "a": "انقل الشخص إلى الظل أو مكان بارد، وأزل الملابس الزائدة، وبرّده بقطع قماش مبللة وبالتهوية، وأعطه الماء بجرعات صغيرة إن كان واعيا. إذا كان مرتبكا أو شديد السخونة أو فقد الوعي فهذه حالة طارئة: اطلب الإسعاف فورا."
+  },
+  "en": {
+   "q": "What should I do for heat stroke?",
+   "k": "heat stroke sunstroke heatwave sun faint dizzy dizziness",
+   "a": "Move the person into the shade or somewhere cool, remove extra clothing, cool them with wet cloths and fanning, and give small sips of water if they are conscious. If they are confused, very hot or lose consciousness, it is an emergency: call or go to rescue services immediately."
+  }
+ },
+ {
+  "id": "brulure",
+  "topic": [
+   "Santé",
+   "الصحة"
+  ],
+  "fr": {
+   "q": "Que faire en cas de brûlure ?",
+   "k": "brûlure feu eau chaude peau cloque",
+   "a": "Refroidir tout de suite sous l'eau fraîche courante pendant 10 à 20 minutes. Retirer bagues et vêtements non collés. Ne pas mettre de beurre, d'huile ni de pâte. Couvrir avec un linge propre. Consulter si la brûlure est large, au visage, aux mains ou si c'est un enfant."
+  },
+  "ar": {
+   "q": "ماذا أفعل عند الحروق؟",
+   "k": "حرق نار ماء ساخن جلد فقاعة",
+   "a": "برّد الحرق فورا بماء جارٍ بارد لمدة 10 إلى 20 دقيقة. انزع الخواتم والملابس غير الملتصقة. لا تضع زبدة أو زيتا أو معجونا. غطِّ بقطعة قماش نظيفة. راجع الطبيب إذا كان الحرق واسعا أو في الوجه أو اليدين أو كان المصاب طفلا."
+  },
+  "en": {
+   "q": "What should I do for a burn?",
+   "k": "burn fire hot water skin blister scald",
+   "a": "Cool it straight away under cool running water for 10 to 20 minutes. Remove rings and clothing that is not stuck. Do not apply butter, oil or paste. Cover with a clean cloth. Seek care if the burn is large, on the face or hands, or if it is a child."
+  }
+ },
+ {
+  "id": "plaie",
+  "topic": [
+   "Santé",
+   "الصحة"
+  ],
+  "fr": {
+   "q": "Comment soigner une coupure ou une plaie ?",
+   "k": "coupure plaie blessure saignement saigne sang pansement tétanos",
+   "a": "Presser la plaie avec un linge propre pendant 10 minutes pour arrêter le saignement. Laver ensuite à l'eau propre et au savon autour de la plaie, rincer abondamment, puis couvrir avec un pansement propre. Vérifier la vaccination contre le tétanos. Consulter si la plaie est profonde, sale, saigne encore, ou devient rouge, chaude ou purulente."
+  },
+  "ar": {
+   "q": "كيف أعالج جرحا أو قطعا في الجلد؟",
+   "k": "جرح قطع نزيف دم ضمادة تيتانوس",
+   "a": "اضغط على الجرح بقطعة قماش نظيفة لمدة 10 دقائق لإيقاف النزيف. ثم اغسل محيط الجرح بماء نظيف وصابون واشطفه جيدا وغطِّه بضمادة نظيفة. تأكد من التطعيم ضد الكزاز. راجع الطبيب إذا كان الجرح عميقا أو متسخا أو استمر نزيفه أو احمرّ وتورّم وخرج منه صديد."
+  },
+  "en": {
+   "q": "How do I treat a cut or wound?",
+   "k": "cut wound injury bleeding bleeds blood dressing bandage tetanus",
+   "a": "Press the wound with a clean cloth for 10 minutes to stop the bleeding. Then wash around the wound with clean water and soap, rinse well and cover with a clean dressing. Check tetanus vaccination. Seek care if the wound is deep, dirty, still bleeding, or becomes red, hot or full of pus."
+  }
+ },
+ {
+  "id": "morsure",
+  "topic": [
+   "Santé",
+   "الصحة"
+  ],
+  "fr": {
+   "q": "Que faire après une morsure de serpent ou une piqûre de scorpion ?",
+   "k": "morsure serpent piqûre scorpion venin vipère mordu mordre mordue animal",
+   "a": "Rester calme, limiter les mouvements et immobiliser le membre touché. Ne pas inciser, ne pas sucer, ne pas poser de garrot serré, ne pas appliquer de remède traditionnel. Aller immédiatement à un centre de santé, si possible porté ou transporté, car le traitement doit être médical."
+  },
+  "ar": {
+   "q": "ماذا أفعل بعد لدغة ثعبان أو عقرب؟",
+   "k": "لدغة ثعبان عقرب سم أفعى عض عضة",
+   "a": "ابقَ هادئا وقلّل الحركة وثبّت العضو المصاب. لا تشق الجرح ولا تمص السم ولا تضع رباطا ضاغطا بشدة ولا تستعمل وصفات تقليدية. توجه فورا إلى المركز الصحي ويفضّل أن تُنقل ولا تمشي، لأن العلاج يجب أن يكون طبيا."
+  },
+  "en": {
+   "q": "What should I do after a snake bite or scorpion sting?",
+   "k": "bite snake sting scorpion venom viper bitten animal",
+   "a": "Stay calm, limit movement and keep the affected limb still. Do not cut, do not suck, do not tie a tight tourniquet, do not apply any traditional remedy. Go straight to a health centre, carried or transported if possible, because treatment must be medical."
+  }
+ },
+ {
+  "id": "grossesse",
+  "topic": [
+   "Santé",
+   "الصحة"
+  ],
+  "fr": {
+   "q": "Quels sont les signes de danger pendant la grossesse ?",
+   "k": "grossesse enceinte femme enceinte danger saignement accouchement bébé",
+   "a": "Aller sans attendre au centre de santé en cas de saignement, fortes douleurs au ventre, fièvre, maux de tête intenses avec vision trouble, gonflement du visage ou des mains, ou si le bébé bouge beaucoup moins. Faire des consultations prénatales régulières et accoucher avec un personnel qualifié."
+  },
+  "ar": {
+   "q": "ما هي علامات الخطر أثناء الحمل؟",
+   "k": "حمل حامل خطر نزيف ولادة جنين",
+   "a": "اذهبي فورا إلى المركز الصحي عند حدوث نزيف أو آلام شديدة في البطن أو حمى أو صداع شديد مع تشوش الرؤية أو تورّم الوجه واليدين، أو إذا قلّت حركة الجنين كثيرا. احرصي على الفحوص المنتظمة أثناء الحمل والولادة بإشراف مختص."
+  },
+  "en": {
+   "q": "What are the danger signs during pregnancy?",
+   "k": "pregnancy pregnant woman danger bleeding birth delivery baby",
+   "a": "Go to the health centre without delay if there is bleeding, severe stomach pain, fever, a bad headache with blurred vision, swelling of the face or hands, or if the baby moves much less. Have regular antenatal check-ups and give birth with a trained attendant."
+  }
+ },
+ {
+  "id": "allaitement",
+  "topic": [
+   "Santé",
+   "الصحة"
+  ],
+  "fr": {
+   "q": "Jusqu'à quand allaiter et quand commencer à nourrir le bébé ?",
+   "k": "allaitement lait maternel bébé nourrisson sevrage bouillie 6 mois",
+   "a": "Le lait maternel seul suffit jusqu'à 6 mois, sans eau ni autre aliment. À partir de 6 mois, continuer à allaiter et ajouter des bouillies enrichies et des aliments variés, en petites quantités, préparés avec des mains et de l'eau propres."
+  },
+  "ar": {
+   "q": "إلى متى أرضع وكيف أبدأ تغذية الرضيع؟",
+   "k": "رضاعة حليب الأم رضيع فطام عصيدة 6 أشهر",
+   "a": "حليب الأم وحده يكفي حتى 6 أشهر دون ماء أو أطعمة أخرى. بعد 6 أشهر واصلي الرضاعة وأضيفي عصائد مغذية وأطعمة متنوعة بكميات صغيرة، محضّرة بأيد وماء نظيفين."
+  },
+  "en": {
+   "q": "How long should I breastfeed and when do I start feeding solids?",
+   "k": "breastfeeding breast milk baby infant weaning porridge 6 months",
+   "a": "Breast milk alone is enough until 6 months, with no water or other food. From 6 months, keep breastfeeding and add enriched porridges and varied foods in small amounts, prepared with clean hands and water."
+  }
+ },
+ {
+  "id": "vaccins",
+  "topic": [
+   "Santé",
+   "الصحة"
+  ],
+  "fr": {
+   "q": "Pourquoi vacciner les enfants et où ?",
+   "k": "vaccin vaccination enfant carnet de santé rougeole polio",
+   "a": "Les vaccins protègent les enfants de maladies graves comme la rougeole ou la polio. Il faut suivre le calendrier de vaccination donné par le centre de santé, qui vaccine gratuitement ou à faible coût, et garder le carnet de santé de l'enfant en lieu sûr."
+  },
+  "ar": {
+   "q": "لماذا نطعّم الأطفال وأين؟",
+   "k": "لقاح تطعيم طفل دفتر صحي حصبة شلل",
+   "a": "اللقاحات تحمي الأطفال من أمراض خطيرة مثل الحصبة وشلل الأطفال. يجب اتباع جدول التطعيم الذي يحدده المركز الصحي، والاحتفاظ بدفتر صحة الطفل في مكان آمن."
+  },
+  "intent": "info",
+  "en": {
+   "q": "Why vaccinate children and where?",
+   "k": "vaccine vaccination immunization child health record measles polio",
+   "a": "Vaccines protect children from serious diseases such as measles or polio. Follow the vaccination schedule given by the health centre, which vaccinates free or at low cost, and keep the child's health record in a safe place."
+  }
+ },
+ {
+  "id": "hepatite-b",
+  "topic": [
+   "Santé",
+   "الصحة"
+  ],
+  "fr": {
+   "q": "Qu'est-ce que l'hépatite B et comment s'en protéger ?",
+   "k": "hépatite B foie virus VHB jaunisse transmission sang vaccin cirrhose",
+   "a": "L'hépatite B est une infection du foie causée par un virus. Elle se transmet par le sang (seringues, objets coupants ou rasoirs partagés), par les rapports sexuels non protégés et de la mère à l'enfant à la naissance. Elle ne se transmet pas en mangeant ensemble, en serrant la main ni par les moustiques. Beaucoup de personnes n'ont aucun signe ; d'autres ont fatigue, urines foncées ou jaunisse. Le vaccin est le meilleur moyen de protection, y compris pour les nouveau-nés. Un simple test sanguin permet de savoir si l'on est infecté : consulter un centre de santé ou un médecin."
+  },
+  "ar": {
+   "q": "ما هو التهاب الكبد ب وكيف أحمي نفسي منه؟",
+   "k": "التهاب الكبد ب الكبد فيروس يرقان عدوى دم لقاح تليف",
+   "a": "التهاب الكبد ب عدوى في الكبد يسببها فيروس. ينتقل عن طريق الدم (المحاقن والأدوات الحادة وشفرات الحلاقة المشتركة) وعبر العلاقات الجنسية غير المحمية ومن الأم إلى الطفل عند الولادة. ولا ينتقل بالأكل معا أو بالمصافحة أو بالبعوض. كثيرون لا تظهر عليهم أعراض، وقد يشعر آخرون بالتعب أو يصبح البول داكنا أو يظهر اصفرار. اللقاح هو أفضل وسيلة للحماية ويُعطى أيضا للمواليد. يكفي تحليل دم للتأكد من الإصابة: راجع المركز الصحي أو الطبيب."
+  },
+  "intent": "info",
+  "en": {
+   "q": "What is hepatitis B and how can I protect myself?",
+   "k": "hepatitis B liver virus HBV jaundice transmission blood vaccine cirrhosis",
+   "a": "Hepatitis B is a liver infection caused by a virus. It spreads through blood (shared syringes, sharp objects or razors), unprotected sex, and from mother to child at birth. It does not spread by eating together, shaking hands or mosquitoes. Many people have no signs; others have tiredness, dark urine or jaundice. The vaccine is the best protection, including for newborns. A simple blood test shows whether you are infected: see a health centre or a doctor."
+  }
+ },
+ {
+  "id": "malnutrition",
+  "topic": [
+   "Santé",
+   "الصحة"
+  ],
+  "fr": {
+   "q": "Comment reconnaître la malnutrition chez l'enfant ?",
+   "k": "malnutrition maigreur enfant faim alimentation œdème nutrition",
+   "a": "Signes d'alerte : enfant très maigre, bras fin, gonflement des pieds ou du visage, fatigue, perte d'appétit, cheveux ternes. Consulter le centre de santé qui peut dépister et fournir un traitement. Au quotidien, varier : céréales, légumineuses, lait, œufs, légumes et fruits."
+  },
+  "ar": {
+   "q": "كيف أتعرف على سوء التغذية عند الطفل؟",
+   "k": "سوء التغذية نحافة طفل جوع غذاء وذمة",
+   "a": "علامات الخطر: نحافة شديدة ورقة الذراع وتورّم القدمين أو الوجه وتعب وفقدان الشهية. راجع المركز الصحي للفحص والعلاج. وفي الحياة اليومية نوّع الغذاء: حبوب وبقوليات وحليب وبيض وخضر وفواكه."
+  },
+  "intent": "info",
+  "en": {
+   "q": "How can I recognize malnutrition in a child?",
+   "k": "malnutrition thin thinness child hunger food swelling oedema nutrition",
+   "a": "Warning signs: a very thin child, thin arm, swollen feet or face, tiredness, loss of appetite, dull hair. See the health centre, which can screen and provide treatment. Day to day, vary the diet: cereals, pulses, milk, eggs, vegetables and fruit."
+  }
+ },
+ {
+  "id": "mains",
+  "topic": [
+   "Hygiène",
+   "النظافة"
+  ],
+  "fr": {
+   "q": "Comment bien se laver les mains ?",
+   "k": "lavage mains savon hygiène microbes",
+   "a": "Mouiller les mains, savonner 20 secondes (paumes, dos, entre les doigts, ongles, poignets), rincer à l'eau propre et sécher à l'air ou avec un linge propre. À faire avant de manger ou cuisiner, et après les toilettes. Si pas de savon, de la cendre peut aider."
+  },
+  "ar": {
+   "q": "كيف أغسل يدي جيدا؟",
+   "k": "غسل اليدين صابون نظافة جراثيم",
+   "a": "بلّل يديك واستعمل الصابون لمدة 20 ثانية مع فرك الكفين وظهر اليدين وبين الأصابع والأظافر، ثم اشطف بماء نظيف وجفّف. اغسل يديك قبل الأكل وبعد الخروج من المرحاض."
+  },
+  "en": {
+   "q": "How do I wash my hands properly?",
+   "k": "handwashing wash hands soap hygiene germs",
+   "a": "Wet your hands, lather with soap for 20 seconds (palms, backs, between fingers, nails, wrists), rinse with clean water and dry in the air or with a clean cloth. Do this before eating or cooking and after the toilet. If there is no soap, ash can help."
+  }
+ },
+ {
+  "id": "eau-potable",
+  "topic": [
+   "Eau",
+   "الماء"
+  ],
+  "fr": {
+   "q": "Comment rendre l'eau potable ?",
+   "k": "eau potable boire bouillir javel filtrer puits purifier",
+   "a": "Filtrer l'eau trouble à travers un tissu propre, puis la faire bouillir 1 minute à gros bouillons et la couvrir pour la refroidir. Conserver dans un récipient propre et fermé. À défaut, utiliser un produit de désinfection de l'eau en suivant la notice."
+  },
+  "ar": {
+   "q": "كيف أجعل الماء صالحا للشرب؟",
+   "k": "ماء شرب غلي تعقيم تصفية بئر",
+   "a": "صفِّ الماء العكر بقطعة قماش نظيفة ثم اغلِه دقيقة كاملة واتركه يبرد مغطى. احفظه في إناء نظيف مغلق. وإن توفر مطهّر للماء فاتبع تعليمات الاستعمال."
+  },
+  "en": {
+   "q": "How do I make water safe to drink?",
+   "k": "safe drinking water drink boil bleach filter well purify",
+   "a": "Filter cloudy water through a clean cloth, then boil it for 1 minute at a rolling boil and cover it to cool. Keep it in a clean closed container. Otherwise use a water disinfectant following the instructions."
+  }
+ },
+ {
+  "id": "eau-stockage",
+  "topic": [
+   "Eau",
+   "الماء"
+  ],
+  "fr": {
+   "q": "Comment conserver l'eau propre à la maison ?",
+   "k": "stocker conserver eau récipient jarre bidon couvercle robinet",
+   "a": "Utiliser un récipient propre, couvert et à ouverture étroite ou avec robinet. Ne pas y plonger les mains ni un gobelet sale : verser avec une louche propre. Laver le récipient régulièrement et le garder à l'ombre, hors de portée des animaux."
+  },
+  "ar": {
+   "q": "كيف أحفظ الماء نظيفا في البيت؟",
+   "k": "تخزين حفظ ماء إناء جرة وعاء غطاء صنبور",
+   "a": "استعمل إناء نظيفا ومغطى بفوهة ضيقة أو بصنبور. لا تُدخل يدك أو كوبا متسخا فيه بل اسكب بمغرفة نظيفة. اغسل الإناء بانتظام واحفظه في الظل بعيدا عن الحيوانات."
+  },
+  "en": {
+   "q": "How do I keep water clean at home?",
+   "k": "store storage keep water container jar jerrycan lid tap",
+   "a": "Use a clean, covered container with a narrow opening or a tap. Do not dip hands or a dirty cup in it: pour with a clean ladle. Wash the container regularly and keep it in the shade, away from animals."
+  }
+ },
+ {
+  "id": "eau-economie",
+  "topic": [
+   "Eau",
+   "الماء"
+  ],
+  "fr": {
+   "q": "Comment économiser l'eau à la maison ?",
+   "k": "économiser eau sécheresse récupérer réutiliser",
+   "a": "Réparer les fuites, laver à la bassine plutôt qu'au robinet courant, réutiliser l'eau de lavage des légumes pour les plantes, arroser tôt le matin ou le soir, récupérer l'eau de pluie."
+  },
+  "ar": {
+   "q": "كيف أوفّر الماء في البيت؟",
+   "k": "توفير ماء جفاف إعادة استعمال",
+   "a": "أصلح التسريبات، واغسل بإناء بدل الصنبور المفتوح، وأعد استعمال ماء غسل الخضر لسقي النباتات، واسقِ في الصباح الباكر أو المساء، واجمع مياه الأمطار."
+  },
+  "en": {
+   "q": "How can I save water at home?",
+   "k": "save water saving drought collect reuse recycle",
+   "a": "Fix leaks, wash using a basin instead of running water, reuse vegetable washing water for plants, water early in the morning or in the evening, and collect rainwater."
+  }
+ },
+ {
+  "id": "irrigation",
+  "topic": [
+   "Agriculture",
+   "الزراعة"
+  ],
+  "fr": {
+   "q": "Comment arroser avec peu d'eau ?",
+   "k": "irrigation goutte à goutte jardin potager paillage arroser",
+   "a": "Arroser au pied des plantes tôt le matin. Couvrir le sol de paille ou de feuilles sèches (paillage) pour garder l'humidité. Goutte-à-goutte artisanal : une bouteille plastique percée de petits trous, enterrée près de la plante, remplie chaque jour."
+  },
+  "ar": {
+   "q": "كيف أسقي بكمية قليلة من الماء؟",
+   "k": "سقي ري بالتنقيط بستان تغطية التربة",
+   "a": "اسقِ عند جذور النبات في الصباح الباكر، وغطِّ التربة بالقش أو الأوراق الجافة للحفاظ على الرطوبة. يمكن صنع ري بالتنقيط بزجاجة بلاستيكية مثقوبة بثقوب صغيرة ومدفونة قرب النبات."
+  },
+  "en": {
+   "q": "How can I water with very little water?",
+   "k": "irrigation drip garden vegetable mulch watering water plants",
+   "a": "Water at the base of the plants early in the morning. Cover the soil with straw or dry leaves (mulch) to keep moisture. Homemade drip: a plastic bottle with small holes, buried near the plant and refilled every day."
+  }
+ },
+ {
+  "id": "stockage-grains",
+  "topic": [
+   "Agriculture",
+   "الزراعة"
+  ],
+  "fr": {
+   "q": "Comment conserver les céréales après la récolte ?",
+   "k": "conservation stockage mil sorgho blé insectes grain humidité riz maïs céréales",
+   "a": "Bien sécher les grains au soleil, trier les grains abîmés, stocker dans des sacs ou bidons hermétiques posés sur des palettes, loin de l'humidité. Vérifier régulièrement la présence d'insectes."
+  },
+  "ar": {
+   "q": "كيف أحفظ الحبوب بعد الحصاد؟",
+   "k": "حفظ تخزين دخن ذرة قمح حشرات رطوبة حبوب ارز ذرة",
+   "a": "جفّف الحبوب جيدا تحت الشمس وأبعد الحبوب التالفة، وخزّنها في أكياس أو أوعية محكمة الإغلاق موضوعة على منصات بعيدا عن الرطوبة. افحصها بانتظام للتأكد من خلوها من الحشرات."
+  },
+  "en": {
+   "q": "How do I store cereals after harvest?",
+   "k": "storage store millet sorghum wheat insects grain moisture rice maize corn cereals",
+   "a": "Dry the grain well in the sun, sort out damaged grains, store in airtight bags or drums placed on pallets, away from damp. Check regularly for insects."
+  }
+ },
+ {
+  "id": "sol-compost",
+  "topic": [
+   "Agriculture",
+   "الزراعة"
+  ],
+  "fr": {
+   "q": "Comment améliorer un sol pauvre ?",
+   "k": "sol terre fertilité compost fumier engrais niébé rotation",
+   "a": "Ajouter du compost ou du fumier bien décomposé, couvrir le sol, et alterner les cultures : planter des légumineuses comme le niébé enrichit la terre en azote. Éviter de laisser le sol nu sous le soleil."
+  },
+  "ar": {
+   "q": "كيف أحسّن تربة فقيرة؟",
+   "k": "تربة خصوبة سماد عضوي روث لوبيا تناوب",
+   "a": "أضف سمادا عضويا أو روثا متحللا جيدا، وغطِّ التربة، وناوب بين المحاصيل: زراعة البقوليات مثل اللوبيا تغني التربة بالأزوت. تجنب ترك التربة عارية تحت الشمس."
+  },
+  "en": {
+   "q": "How can I improve poor soil?",
+   "k": "soil land fertility compost manure fertilizer cowpea rotation",
+   "a": "Add compost or well-rotted manure, cover the soil and rotate crops: growing legumes such as cowpea enriches the soil with nitrogen. Avoid leaving bare soil in the sun."
+  }
+ },
+ {
+  "id": "desertification",
+  "topic": [
+   "Environnement",
+   "البيئة"
+  ],
+  "fr": {
+   "q": "Comment lutter contre l'avancée du sable et l'érosion ?",
+   "k": "sable désertification ensablement vent érosion haie arbres demi-lune envahit envahir envahissent champ champs ensablement",
+   "a": "Planter des haies d'arbres ou d'arbustes adaptés comme brise-vent, fixer le sable avec des clôtures de branchages, et creuser des demi-lunes ou cuvettes pour retenir l'eau de pluie autour des plantations. Éviter le surpâturage et la coupe d'arbres."
+  },
+  "ar": {
+   "q": "كيف أواجه زحف الرمال والتعرية؟",
+   "k": "رمال تصحر ريح تعرية سياج أشجار أنصاف دوائر",
+   "a": "ازرع أسيجة من الأشجار أو الشجيرات الملائمة كمصدّات للريح، وثبّت الرمال بحواجز من الأغصان، واحفر أحواضا على شكل نصف دائرة لحجز مياه المطر حول المزروعات. تجنب الرعي الجائر وقطع الأشجار."
+  },
+  "en": {
+   "q": "How can I fight advancing sand and erosion?",
+   "k": "sand desertification encroachment wind erosion hedge trees half-moon invades invading field fields dune",
+   "a": "Plant hedges of suitable trees or shrubs as windbreaks, fix the sand with brushwood fences, and dig half-moons or basins to hold rainwater around plantings. Avoid overgrazing and cutting trees."
+  }
+ },
+ {
+  "id": "elevage",
+  "topic": [
+   "Élevage",
+   "الثروة الحيوانية"
+  ],
+  "fr": {
+   "q": "Comment garder son troupeau en bonne santé ?",
+   "k": "élevage troupeau chameau chèvre mouton vache vétérinaire vaccination abreuver",
+   "a": "Faire vacciner et déparasiter les animaux avec un vétérinaire ou un agent d'élevage, les abreuver régulièrement, leur offrir de l'ombre, éviter le surpâturage en faisant tourner les zones de pâture, isoler un animal malade et ne pas consommer la viande d'un animal mort de maladie."
+  },
+  "ar": {
+   "q": "كيف أحافظ على صحة قطيعي؟",
+   "k": "قطيع إبل ماعز غنم بقر بيطري تطعيم سقي",
+   "a": "طعّم الحيوانات وعالجها من الطفيليات بإشراف بيطري أو عون تربية، واسقها بانتظام ووفّر لها الظل، وتناوب على مناطق الرعي لتجنب الرعي الجائر، واعزل الحيوان المريض ولا تأكل لحم حيوان نفق بسبب مرض."
+  },
+  "en": {
+   "q": "How do I keep my herd healthy?",
+   "k": "livestock herd camel goat sheep cow vet veterinary vaccination water animals",
+   "a": "Have animals vaccinated and dewormed by a vet or livestock worker, water them regularly, give them shade, avoid overgrazing by rotating grazing areas, isolate a sick animal and do not eat the meat of an animal that died of disease."
+  }
+ },
+ {
+  "id": "dattes",
+  "topic": [
+   "Agriculture",
+   "الزراعة"
+  ],
+  "fr": {
+   "q": "Comment conserver les dattes ?",
+   "k": "dattes palmier conservation stockage fruits secs",
+   "a": "Choisir des dattes bien mûres et saines, les sécher si nécessaire, puis les stocker dans un récipient propre et fermé, au frais et au sec, à l'abri des insectes et de l'humidité. Écarter régulièrement les fruits abîmés."
+  },
+  "ar": {
+   "q": "كيف أحفظ التمر؟",
+   "k": "تمر نخيل حفظ تخزين",
+   "a": "اختر تمرا ناضجا وسليما وجفّفه عند الحاجة، ثم احفظه في وعاء نظيف مغلق في مكان بارد وجاف بعيدا عن الحشرات والرطوبة. أزل الثمار التالفة باستمرار."
+  },
+  "en": {
+   "q": "How do I store dates?",
+   "k": "dates date palm storage preserve dried fruit",
+   "a": "Choose ripe, healthy dates, dry them if needed, then store them in a clean closed container, in a cool dry place, safe from insects and damp. Remove damaged fruit regularly."
+  }
+ },
+ {
+  "id": "pourcentage",
+  "topic": [
+   "Éducation",
+   "التعليم"
+  ],
+  "fr": {
+   "q": "Comment calculer un pourcentage ?",
+   "k": "pourcentage calcul mathématiques remise proportion",
+   "a": "Pourcentage = (partie ÷ total) × 100. Exemple : 15 élèves sur 60 → 15 ÷ 60 × 100 = 25 %. Pour 20 % de 150 : 150 × 20 ÷ 100 = 30."
+  },
+  "ar": {
+   "q": "كيف أحسب النسبة المئوية؟",
+   "k": "نسبة مئوية حساب رياضيات تخفيض",
+   "a": "النسبة المئوية = (الجزء ÷ المجموع) × 100. مثال: 15 تلميذا من 60 ← 15 ÷ 60 × 100 = 25٪. لحساب 20٪ من 150: 150 × 20 ÷ 100 = 30."
+  },
+  "en": {
+   "q": "How do I calculate a percentage?",
+   "k": "percentage percent calculation maths math discount proportion",
+   "a": "Percentage = (part ÷ total) × 100. Example: 15 pupils out of 60 → 15 ÷ 60 × 100 = 25%. For 20% of 150: 150 × 20 ÷ 100 = 30."
+  }
+ },
+ {
+  "id": "regle-trois",
+  "topic": [
+   "Éducation",
+   "التعليم"
+  ],
+  "fr": {
+   "q": "Comment faire une règle de trois ?",
+   "k": "règle de trois proportionnalité produit en croix mathématiques",
+   "a": "Si 3 kg coûtent 600, combien coûtent 5 kg ? On calcule le prix de 5 kg = 5 × 600 ÷ 3 = 1000. Principe : on multiplie en croix, puis on divise par le nombre restant."
+  },
+  "ar": {
+   "q": "كيف أحل مسألة التناسب (قاعدة الثلاثة)؟",
+   "k": "قاعدة الثلاثة تناسب الضرب التبادلي رياضيات",
+   "a": "إذا كان ثمن 3 كغ هو 600 فما ثمن 5 كغ؟ الجواب = 5 × 600 ÷ 3 = 1000. المبدأ: نضرب بالتقاطع ثم نقسم على العدد المتبقي."
+  },
+  "en": {
+   "q": "How do I use the rule of three?",
+   "k": "rule of three proportion cross multiplication maths math ratio",
+   "a": "If 3 kg cost 600, how much do 5 kg cost? The price of 5 kg = 5 × 600 ÷ 3 = 1000. Principle: multiply across, then divide by the remaining number."
+  }
+ },
+ {
+  "id": "aire",
+  "topic": [
+   "Éducation",
+   "التعليم"
+  ],
+  "fr": {
+   "q": "Quelles sont les formules d'aire et de périmètre ?",
+   "k": "aire surface périmètre rectangle carré cercle triangle formule géométrie",
+   "a": "Rectangle : aire = longueur × largeur, périmètre = 2 × (longueur + largeur). Carré : aire = côté × côté. Triangle : aire = base × hauteur ÷ 2. Cercle : aire = π × rayon × rayon, circonférence = 2 × π × rayon, avec π ≈ 3,14."
+  },
+  "ar": {
+   "q": "ما هي قوانين المساحة والمحيط؟",
+   "k": "مساحة محيط مستطيل مربع دائرة مثلث قانون هندسة",
+   "a": "المستطيل: المساحة = الطول × العرض، المحيط = 2 × (الطول + العرض). المربع: المساحة = الضلع × الضلع. المثلث: المساحة = القاعدة × الارتفاع ÷ 2. الدائرة: المساحة = π × نصف القطر × نصف القطر، والمحيط = 2 × π × نصف القطر، حيث π ≈ 3,14."
+  },
+  "en": {
+   "q": "What are the formulas for area and perimeter?",
+   "k": "area surface perimeter rectangle square circle triangle formula geometry",
+   "a": "Rectangle: area = length × width, perimeter = 2 × (length + width). Square: area = side × side. Triangle: area = base × height ÷ 2. Circle: area = π × radius × radius, circumference = 2 × π × radius, with π ≈ 3.14."
+  }
+ },
+ {
+  "id": "etudier",
+  "topic": [
+   "Éducation",
+   "التعليم"
+  ],
+  "fr": {
+   "q": "Comment mieux réviser et apprendre ?",
+   "k": "réviser étudier apprendre mémoriser examen concentration études",
+   "a": "Travailler par séances de 25 minutes avec 5 minutes de pause, réviser plusieurs fois à intervalles espacés plutôt que la veille, expliquer la leçon avec ses propres mots, faire des exercices, bien dormir. Éloigner le téléphone pendant le travail."
+  },
+  "ar": {
+   "q": "كيف أراجع وأتعلم بشكل أفضل؟",
+   "k": "مراجعة دراسة تعلم حفظ امتحان تركيز",
+   "a": "اعمل بحصص مدتها 25 دقيقة تتبعها راحة 5 دقائق، وراجع عدة مرات على فترات متباعدة بدل ليلة الامتحان، واشرح الدرس بكلماتك وحلّ تمارين ونم جيدا. أبعد الهاتف أثناء العمل."
+  },
+  "en": {
+   "q": "How can I revise and learn better?",
+   "k": "revise study learn memorize exam concentration studies studying",
+   "a": "Work in 25-minute sessions with 5-minute breaks, revise several times at spaced intervals rather than the night before, explain the lesson in your own words, do exercises and sleep well. Keep your phone away while you work."
+  }
+ },
+ {
+  "id": "lecture-enfant",
+  "topic": [
+   "Éducation",
+   "التعليم"
+  ],
+  "fr": {
+   "q": "Comment aider un enfant à apprendre à lire ?",
+   "k": "lecture enfant lire apprendre alphabet livre école parents",
+   "a": "Lui parler et lui raconter des histoires chaque jour, lire ensemble 10 à 15 minutes, montrer les lettres dans la vie quotidienne (enseignes, emballages), l'encourager sans le comparer. La régularité compte plus que la durée."
+  },
+  "ar": {
+   "q": "كيف أساعد طفلا على تعلم القراءة؟",
+   "k": "قراءة طفل تعلم حروف كتاب مدرسة أهل",
+   "a": "تحدّث إليه واحكِ له القصص كل يوم، واقرأ معه 10 إلى 15 دقيقة، وأره الحروف في الحياة اليومية (اللافتات والعبوات)، وشجّعه دون مقارنته بغيره. الانتظام أهم من طول المدة."
+  },
+  "en": {
+   "q": "How can I help a child learn to read?",
+   "k": "reading child read learn alphabet book school parents",
+   "a": "Talk to them and tell stories every day, read together for 10 to 15 minutes, point out letters in daily life (signs, packaging) and encourage them without comparing. Regularity matters more than length."
+  }
+ },
+ {
+  "id": "arnaque",
+  "topic": [
+   "Numérique",
+   "الرقمنة"
+  ],
+  "fr": {
+   "q": "Comment éviter les arnaques par téléphone et mobile money ?",
+   "k": "arnaque fraude escroquerie code secret PIN OTP mobile money message gagné sms",
+   "a": "Ne jamais donner son code secret, PIN ou code reçu par SMS, même à quelqu'un qui se dit agent ou banque. Se méfier des messages disant « vous avez gagné » ou demandant un paiement urgent. En cas de doute, raccrocher et appeler soi-même le numéro officiel."
+  },
+  "ar": {
+   "q": "كيف أتجنب الاحتيال عبر الهاتف والمحفظة الإلكترونية؟",
+   "k": "احتيال نصب رمز سري كود رسالة ربحت تحويل أموال",
+   "a": "لا تعطِ أبدا رمزك السري أو الرمز الذي وصلك برسالة، حتى لمن يدّعي أنه موظف أو بنك. احذر الرسائل التي تقول «لقد ربحت» أو تطلب دفعا عاجلا. عند الشك أنهِ المكالمة واتصل أنت بالرقم الرسمي."
+  },
+  "en": {
+   "q": "How do I avoid phone and mobile money scams?",
+   "k": "scam fraud swindle secret code PIN OTP mobile money message won sms",
+   "a": "Never give your secret code, PIN or a code received by SMS, even to someone who claims to be an agent or the bank. Be wary of messages saying \"you have won\" or asking for an urgent payment. If in doubt, hang up and call the official number yourself."
+  },
+  "intent": "info"
+ },
+ {
+  "id": "motdepasse",
+  "topic": [
+   "Numérique",
+   "الرقمنة"
+  ],
+  "fr": {
+   "q": "Comment créer un bon mot de passe ?",
+   "k": "mot de passe sécurité compte piratage code",
+   "a": "Choisir une phrase longue facile à retenir (au moins 12 caractères), différente pour chaque compte important, sans date de naissance ni nom. Ne jamais le partager et activer la double vérification quand elle existe."
+  },
+  "ar": {
+   "q": "كيف أنشئ كلمة مرور قوية؟",
+   "k": "كلمة مرور سر حماية حساب اختراق",
+   "a": "اختر جملة طويلة سهلة التذكر (12 حرفا على الأقل) ومختلفة لكل حساب مهم، دون تاريخ ميلاد أو اسم. لا تشاركها مع أحد وفعّل التحقق بخطوتين إن توفر."
+  },
+  "en": {
+   "q": "How do I create a good password?",
+   "k": "password security account hacking code passphrase",
+   "a": "Choose a long phrase that is easy to remember (at least 12 characters), different for each important account, with no birth date or name. Never share it and turn on two-step verification when available."
+  }
+ },
+ {
+  "id": "batterie",
+  "topic": [
+   "Numérique",
+   "الرقمنة"
+  ],
+  "fr": {
+   "q": "Comment économiser la batterie du téléphone ?",
+   "k": "batterie téléphone économie énergie autonomie charge",
+   "a": "Baisser la luminosité, activer le mode économie d'énergie, couper Bluetooth, GPS et données mobiles quand ils ne servent pas, fermer les applications en arrière-plan. Cet assistant fonctionne hors ligne et consomme très peu."
+  },
+  "ar": {
+   "q": "كيف أوفّر بطارية الهاتف؟",
+   "k": "بطارية هاتف توفير طاقة شحن",
+   "a": "خفّض سطوع الشاشة وفعّل وضع توفير الطاقة، وأغلق البلوتوث وتحديد الموقع وبيانات الهاتف عند عدم الحاجة، وأغلق التطبيقات العاملة في الخلفية. هذا المساعد يعمل بدون إنترنت ويستهلك القليل."
+  },
+  "en": {
+   "q": "How can I save my phone battery?",
+   "k": "battery phone saving energy autonomy charge",
+   "a": "Lower the brightness, turn on power-saving mode, switch off Bluetooth, GPS and mobile data when not needed, and close background apps. This assistant works offline and uses very little power."
+  }
+ },
+ {
+  "id": "donnees-mobiles",
+  "topic": [
+   "Numérique",
+   "الرقمنة"
+  ],
+  "fr": {
+   "q": "Comment économiser les données mobiles ?",
+   "k": "données mobiles internet forfait data mégas économiser wifi",
+   "a": "Désactiver les mises à jour automatiques et la lecture automatique des vidéos, activer le mode économie de données, télécharger ce qui est lourd uniquement en Wi-Fi, et préférer les applications légères et utilisables hors ligne."
+  },
+  "ar": {
+   "q": "كيف أوفّر بيانات الإنترنت في الهاتف؟",
+   "k": "بيانات إنترنت باقة ميغا توفير واي فاي",
+   "a": "أوقف التحديثات التلقائية وتشغيل الفيديو التلقائي، وفعّل وضع توفير البيانات، ولا تنزّل الملفات الثقيلة إلا عبر الواي فاي، وفضّل التطبيقات الخفيفة التي تعمل بدون اتصال."
+  },
+  "en": {
+   "q": "How can I save mobile data?",
+   "k": "mobile data internet data plan megabytes save wifi",
+   "a": "Turn off automatic updates and video autoplay, enable data-saver mode, download heavy files only on Wi-Fi, and prefer light apps that work offline."
+  }
+ },
+ {
+  "id": "incendie",
+  "topic": [
+   "Sécurité",
+   "السلامة"
+  ],
+  "fr": {
+   "q": "Que faire en cas d'incendie à la maison ?",
+   "k": "incendie feu flamme fumée urgence extincteur évacuer",
+   "a": "Sortir immédiatement, prévenir les voisins et appeler les secours. Ne pas retourner chercher des objets. Ne jamais jeter d'eau sur un feu d'huile ou un feu électrique : couvrir la casserole d'un couvercle ou couper le courant. Ramper près du sol si la pièce est enfumée."
+  },
+  "ar": {
+   "q": "ماذا أفعل عند اندلاع حريق في البيت؟",
+   "k": "حريق نار دخان طوارئ إخلاء",
+   "a": "اخرج فورا وأبلغ الجيران واطلب النجدة. لا تعد لأخذ أغراض. لا ترمِ الماء على حريق زيت أو حريق كهربائي: غطِّ القدر بغطاء أو اقطع التيار. ازحف قرب الأرض إذا امتلأت الغرفة بالدخان."
+  },
+  "en": {
+   "q": "What should I do if there is a fire at home?",
+   "k": "fire flame smoke emergency extinguisher evacuate house",
+   "a": "Get out immediately, warn the neighbours and call for help. Do not go back for belongings. Never throw water on an oil fire or an electrical fire: cover the pan with a lid or cut the power. Crawl near the floor if the room is smoky."
+  }
+ },
+ {
+  "id": "monoxyde",
+  "topic": [
+   "Sécurité",
+   "السلامة"
+  ],
+  "fr": {
+   "q": "Pourquoi ne pas faire du charbon dans une pièce fermée ?",
+   "k": "charbon braise monoxyde carbone intoxication chauffage fumée gaz",
+   "a": "Le charbon, le bois et les groupes électrogènes dégagent du monoxyde de carbone, un gaz invisible et sans odeur qui peut tuer pendant le sommeil. Ne jamais les utiliser dans une pièce fermée. Si maux de tête, nausées ou vertiges : sortir à l'air libre, aérer et consulter."
+  },
+  "ar": {
+   "q": "لماذا لا أشعل الفحم في غرفة مغلقة؟",
+   "k": "فحم جمر أول أكسيد الكربون اختناق تدفئة غاز",
+   "a": "الفحم والخشب ومولدات الكهرباء تطلق أول أكسيد الكربون، وهو غاز لا لون له ولا رائحة وقد يقتل أثناء النوم. لا تستعملها أبدا في غرفة مغلقة. عند الصداع أو الغثيان أو الدوخة اخرج إلى الهواء الطلق وهوِّ المكان وراجع الطبيب."
+  },
+  "en": {
+   "q": "Why should I not burn charcoal in a closed room?",
+   "k": "charcoal embers carbon monoxide poisoning heating smoke gas",
+   "a": "Charcoal, wood and generators give off carbon monoxide, an invisible, odourless gas that can kill during sleep. Never use them in a closed room. If you have headaches, nausea or dizziness: get into fresh air, ventilate and seek care."
+  }
+ },
+ {
+  "id": "route",
+  "topic": [
+   "Sécurité",
+   "السلامة"
+  ],
+  "fr": {
+   "q": "Quelles sont les règles de sécurité routière de base ?",
+   "k": "route circulation accident casque ceinture moto voiture conduite piéton",
+   "a": "Porter la ceinture ou le casque, respecter la vitesse, ne pas téléphoner en conduisant ni conduire fatigué, traverser sur les passages et regarder des deux côtés. Les enfants doivent voyager assis, jamais sur les genoux."
+  },
+  "ar": {
+   "q": "ما هي قواعد السلامة الطرقية الأساسية؟",
+   "k": "طريق مرور حادث خوذة حزام دراجة سيارة سياقة راجل",
+   "a": "ضع حزام الأمان أو الخوذة والتزم بالسرعة المحددة، ولا تستعمل الهاتف أثناء السياقة ولا تسق وأنت متعب، واعبر من الممرات وانظر في الاتجاهين. على الأطفال الجلوس في مقاعدهم لا على الأرجل."
+  },
+  "en": {
+   "q": "What are the basic road safety rules?",
+   "k": "road traffic accident helmet seatbelt seat belt motorbike car driving pedestrian",
+   "a": "Wear a seat belt or helmet, respect the speed limit, do not use the phone while driving or drive tired, cross at crossings and look both ways. Children must ride seated, never on laps."
+  }
+ },
+ {
+  "id": "inondation",
+  "topic": [
+   "Sécurité",
+   "السلامة"
+  ],
+  "fr": {
+   "q": "Que faire en cas d'inondation ?",
+   "k": "inondation crue pluie eau montée catastrophe évacuation",
+   "a": "Monter en hauteur ou rejoindre un lieu sûr, couper l'électricité, ne pas marcher ni conduire dans l'eau qui monte. Emporter eau potable, médicaments et documents. Après la crue, ne pas boire l'eau des puits sans la traiter et éviter l'eau stagnante."
+  },
+  "ar": {
+   "q": "ماذا أفعل عند حدوث فيضان؟",
+   "k": "فيضان سيل مطر ماء ارتفاع كارثة إخلاء",
+   "a": "اصعد إلى مكان مرتفع أو توجه إلى مكان آمن، واقطع الكهرباء، ولا تمشِ ولا تسق في مياه مرتفعة. خذ معك ماء الشرب والأدوية والوثائق. بعد الفيضان لا تشرب ماء الآبار دون معالجته وتجنب المياه الراكدة."
+  },
+  "en": {
+   "q": "What should I do in a flood?",
+   "k": "flood flooding rain rising water disaster evacuation",
+   "a": "Move to higher ground or a safe place, switch off the electricity, and do not walk or drive in rising water. Take drinking water, medicines and documents. After the flood, do not drink well water without treating it and avoid standing water."
+  }
+ },
+ {
+  "id": "dechets",
+  "topic": [
+   "Environnement",
+   "البيئة"
+  ],
+  "fr": {
+   "q": "Comment mieux gérer ses déchets ?",
+   "k": "déchets ordures plastique sacs recyclage brûler réutiliser propreté",
+   "a": "Réduire les emballages, réutiliser bouteilles et sacs, séparer déchets organiques (à composter) et plastiques, ne pas jeter dans la rue ni les cours d'eau, et éviter de brûler le plastique dont la fumée est toxique."
+  },
+  "ar": {
+   "q": "كيف أتعامل مع النفايات بشكل أفضل؟",
+   "k": "نفايات قمامة بلاستيك أكياس تدوير حرق نظافة",
+   "a": "قلّل من العبوات، وأعد استعمال القوارير والأكياس، وافصل النفايات العضوية (للتسميد) عن البلاستيك، ولا ترمِ في الشارع أو مجاري المياه، وتجنب حرق البلاستيك لأن دخانه سام."
+  },
+  "en": {
+   "q": "How can I manage my waste better?",
+   "k": "waste rubbish trash plastic bags recycling burn reuse cleanliness",
+   "a": "Reduce packaging, reuse bottles and bags, separate organic waste (to compost) from plastics, do not throw anything in the street or in watercourses, and avoid burning plastic, whose smoke is toxic."
+  }
+ },
+ {
+  "id": "canicule",
+  "topic": [
+   "Environnement",
+   "البيئة"
+  ],
+  "fr": {
+   "q": "Comment se protéger pendant une vague de chaleur ?",
+   "k": "chaleur canicule soleil température élevée été protéger",
+   "a": "Éviter de sortir entre midi et 16 h, porter des vêtements amples et clairs, se couvrir la tête, boire régulièrement même sans soif, rester à l'ombre et surveiller les enfants, les personnes âgées et les malades."
+  },
+  "ar": {
+   "q": "كيف أحمي نفسي أثناء موجة الحر؟",
+   "k": "حر موجة حرارة شمس صيف ارتفاع الحرارة حماية",
+   "a": "تجنب الخروج بين الظهر والرابعة عصرا، وارتدِ ملابس واسعة فاتحة، وغطِّ رأسك، واشرب باستمرار حتى دون عطش، وابقَ في الظل وراقب الأطفال وكبار السن والمرضى."
+  },
+  "intent": "prevention",
+  "en": {
+   "q": "How can I protect myself during a heatwave?",
+   "k": "heat heatwave sun high temperature summer protect",
+   "a": "Avoid going out between noon and 4 pm, wear loose light-coloured clothes, cover your head, drink regularly even when not thirsty, stay in the shade and watch over children, older people and the sick."
+  }
+ },
+ {
+  "id": "epargne",
+  "topic": [
+   "Vie pratique",
+   "الحياة اليومية"
+  ],
+  "fr": {
+   "q": "Comment commencer à épargner avec peu de revenus ?",
+   "k": "épargne économiser argent budget dépenses tontine revenu",
+   "a": "Noter ses dépenses pendant un mois, mettre de côté une petite somme dès qu'on reçoit un revenu avant de dépenser, fixer un objectif simple, et séparer l'argent mis de côté de l'argent du quotidien. Même de petites sommes régulières comptent."
+  },
+  "ar": {
+   "q": "كيف أبدأ الادخار بدخل محدود؟",
+   "k": "ادخار توفير مال ميزانية مصاريف دخل",
+   "a": "سجّل مصاريفك لمدة شهر، واعزل مبلغا صغيرا بمجرد حصولك على الدخل قبل الإنفاق، وضع هدفا بسيطا، وافصل مال الادخار عن مال المصروف اليومي. المبالغ الصغيرة المنتظمة لها أثر."
+  },
+  "en": {
+   "q": "How can I start saving with a low income?",
+   "k": "savings save money budget spending tontine income",
+   "a": "Write down your spending for a month, put a small amount aside as soon as you receive income before spending, set a simple goal, and keep the saved money separate from daily money. Even small regular amounts count."
+  }
+ }
+]

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Démo d'intégration — cockpit hôte + Maluma</title>
+<style>body{font:16px system-ui,sans-serif;margin:0;padding:1.2rem;background:#0b1030;color:#eef1ff}h1{font-size:1.3rem}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.6rem;max-width:760px}
+button{padding:.8rem;border-radius:12px;border:1px solid #2a3270;background:#141b48;color:#eef1ff;font:inherit;cursor:pointer}button:hover{border-color:#f2b63d}
+p{color:#9aa5da;max-width:60ch}</style>
+<h1>Cockpit de l'explorateur (page hôte simulée)</h1>
+<p>Chaque bouton simule une alerte de votre application. Maluma s'ouvre et affiche la bonne fiche, sans réseau.</p>
+<div class="g">
+<button onclick="Maluma.alert('snake')">Serpent détecté</button>
+<button onclick="Maluma.alert('heatsigns')">Risque de coup de chaleur</button>
+<button onclick="Maluma.alert('storm')">Orage imminent</button>
+<button onclick="Maluma.alert('sand')">Tempête de sable</button>
+<button onclick="Maluma.alert('checklist')">Préparer une sortie</button>
+<button onclick="Maluma.alert('sos')">Appel de secours</button>
+<button onclick="Maluma.open()">Ouvrir Maluma</button>
+</div>
+<script src="embed.js"></script>

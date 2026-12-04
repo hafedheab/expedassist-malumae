@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ExpedAssist – Mission Namib</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= SVG SPRITES ================= -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1630"/><stop offset=".35" stop-color="#5a2a3a"/>
+      <stop offset=".62" stop-color="#d8582a"/><stop offset=".78" stop-color="#f59a3c"/>
+      <stop offset="1" stop-color="#7a3018"/>
+    </linearGradient>
+    <linearGradient id="gDune1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9541f"/><stop offset="1" stop-color="#5a2410"/></linearGradient>
+    <linearGradient id="gDune2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a3a17"/><stop offset="1" stop-color="#2c120a"/></linearGradient>
+    <radialGradient id="gSun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a" stop-opacity=".95"/><stop offset=".3" stop-color="#ff9a3c" stop-opacity=".55"/><stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gDome" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#ffe6b8"/><stop offset=".5" stop-color="#e9a565"/><stop offset="1" stop-color="#6b3a22"/></radialGradient>
+    <linearGradient id="gBtn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb43a"/><stop offset="1" stop-color="#ff7d12"/></linearGradient>
+  </defs>
+
+  <!-- Desert scene -->
+  <symbol id="scene" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice">
+    <rect width="800" height="400" fill="url(#gSky)"/>
+    <circle cx="520" cy="215" r="180" fill="url(#gSun)"/>
+    <path d="M0 210 L80 170 L150 195 L230 140 L310 190 L390 150 L470 200 L560 160 L640 195 L720 150 L800 180 V260 H0Z" fill="#4a2030" opacity=".75"/>
+    <path d="M0 250 Q160 190 330 240 T650 225 T800 235 V400 H0Z" fill="url(#gDune1)"/>
+    <path d="M0 300 Q200 250 420 300 T800 290 V400 H0Z" fill="url(#gDune2)"/>
+    <g opacity=".95">
+      <ellipse cx="560" cy="268" rx="62" ry="10" fill="#2a120a" opacity=".5"/>
+      <path d="M505 268 A55 50 0 0 1 615 268Z" fill="url(#gDome)"/>
+      <path d="M520 268 A40 38 0 0 1 600 268 M540 238 L580 238 M530 252 L590 252" stroke="#7a4426" stroke-width="1.2" fill="none" opacity=".6"/>
+      <path d="M430 268 A28 26 0 0 1 486 268Z" fill="url(#gDome)"/>
+      <path d="M380 270 L405 238 L430 270Z" fill="#e8c9a0"/><path d="M405 238 L405 270" stroke="#7a4426"/>
+      <path d="M640 270 L662 242 L684 270Z" fill="#e8c9a0"/>
+      <circle cx="470" cy="262" r="2" fill="#ffd27a"/><circle cx="625" cy="262" r="2" fill="#ffd27a"/>
+    </g>
+  </symbol>
+
+  <!-- Logo -->
+  <symbol id="logo" viewBox="0 0 60 30"><path d="M2 28 L20 6 L30 18 L38 9 L58 28" fill="none" stroke="url(#gBtn)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+
+  <!-- Icons (stroke) -->
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-8-5.3-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.7-8 11-8 11z"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 0-8 6 6 0 0 0-11.5 1.5A3.3 3.3 0 0 0 7 18z"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/></symbol>
+  <symbol id="i-robot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="10" rx="3"/><path d="M12 4v4M8 13h.01M16 13h.01M2 12v3M22 12v3"/></symbol>
+  <symbol id="i-tasks" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="m8 12 3 3 5-6"/></symbol>
+  <symbol id="i-data" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 20h20zM12 10v4M12 17h.01"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-useradd" viewBox="0 0 24 24"><circle cx="10" cy="8" r="4"/><path d="M2 21a8 8 0 0 1 14-5M19 14v6M16 17h6"/></symbol>
+  <symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16a3 3 0 0 1 6 0M14 10h4M14 14h4"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M3 16a9 9 0 1 1 18 0M12 16l4-5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s7 7.5 7 12a7 7 0 0 1-14 0c0-4.5 7-12 7-12z"/></symbol>
+  <symbol id="i-thermo" viewBox="0 0 24 24"><path d="M14 14V5a2 2 0 0 0-4 0v9a4 4 0 1 0 4 0z"/></symbol>
+  <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 9h11a3 3 0 1 0-3-3M3 14h15a3 3 0 1 1-3 3M3 19h7"/></symbol>
+  <symbol id="i-press" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 13l4-4M8 4h8"/></symbol>
+  <symbol id="i-tired" viewBox="0 0 24 24"><path d="M4 20c2-4 4-6 8-6M8 8l3 3 4-5M14 20h6v-5"/></symbol>
+  <symbol id="i-battery" viewBox="0 0 24 24"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2"/><rect x="4" y="9" width="12" height="6" fill="currentColor"/></symbol>
+  <symbol id="i-signal" viewBox="0 0 24 24"><path d="M4 20v-3M9 20v-7M14 20V9M19 20V4"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3-6.2M20 4v5h-5"/></symbol>
+  <symbol id="i-pad" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M16 12h.01M18 14h.01"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M4 20h16"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol>
+  <symbol id="i-nav" viewBox="0 0 24 24"><path d="M21 3 3 10l8 3 3 8z"/></symbol>
+  <symbol id="i-sos" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M7.5 7.5a6 6 0 0 0 0 9M16.5 7.5a6 6 0 0 1 0 9M4.5 4.5a10 10 0 0 0 0 15M19.5 4.5a10 10 0 0 1 0 15"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z" fill="currentColor"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></symbol>
+  <symbol id="i-sat" viewBox="0 0 24 24"><path d="M5 19a9 9 0 0 1 0-12M9 15a4 4 0 0 1 0-5M14 4l6 6-4 4-6-6z"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M7 11V5a1.5 1.5 0 0 1 3 0v5M10 10V4a1.5 1.5 0 0 1 3 0v6M13 10V5a1.5 1.5 0 0 1 3 0v6M16 11V8a1.5 1.5 0 0 1 3 0v6a7 7 0 0 1-12 5l-3-4a1.5 1.5 0 0 1 2.3-2L7 14"/></symbol>
+</svg>
+
+<!-- ================= 1. HOME / LANDING ================= -->
+<section class="screen" id="home">
+  <div class="landing">
+    <img class="scene" src="img/hero.jpg" alt="">
+    <div class="landing-shade"></div>
+    <header class="topnav" dir="ltr">
+      <a class="brand" href="#home"><svg class="logo"><use href="#logo"/></svg><span><b>ExpedAssist</b><small>Mission Namib</small></span></a>
+      <nav>
+        <a href="#home" class="active">الرئيسية</a>
+        <button class="lang-toggle" id="languageToggle" type="button" aria-label="التبديل إلى الفرنسية">FR</button>
+      </nav>
+    </header>
+    <div class="hero">
+      <h1>المساعد الرقمي<br>للمستكشف في<br>الظروف القاسية</h1>
+      <p>مراقبة • وقاية • مساعدة • قرار</p>
+      <a href="#login" class="btn btn-primary btn-lg">ابدأ رحلتك <svg class="ic"><use href="#i-arrow"/></svg></a>
+      <a href="#journey" class="link-play"><svg class="ic"><use href="#i-play"/></svg> اكتشف المهمة</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2. LOGIN ================= -->
+<section class="screen auth" id="login">
+  <div class="auth-card">
+    <button class="lang-toggle" type="button" data-language-toggle aria-label="التبديل إلى الفرنسية">FR</button>
+    <a class="auth-brand" href="#home" aria-label="العودة إلى الرئيسية"><svg class="logo"><use href="#logo"/></svg><b>ExpedAssist</b><small>Mission Namib</small></a>
+    <h2>تسجيل الدخول</h2>
+    <p class="auth-note">حساب تجريبي محفوظ في هذا المتصفح فقط</p>
+    <form id="loginForm">
+      <label class="field"><svg class="ic"><use href="#i-mail"/></svg><input id="loginEmail" type="email" autocomplete="email" placeholder="البريد الإلكتروني" required></label>
+      <label class="field"><svg class="ic"><use href="#i-lock"/></svg><input id="loginPassword" type="password" autocomplete="current-password" placeholder="كلمة المرور" required><button type="button" class="eye"><svg class="ic"><use href="#i-eye"/></svg></button></label>
+      <div class="row-between small">
+        <label class="chk"><input id="rememberMe" type="checkbox" checked><span></span> تذكرني</label>
+        <button type="button" class="text-button muted" id="forgotPassword">نسيت كلمة المرور؟</button>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit">تسجيل الدخول <svg class="ic"><use href="#i-arrow"/></svg></button>
+      <div class="or">أو</div>
+      <button type="button" class="btn btn-ghost btn-block" data-demo-provider="Google">متابعة عبر Google <b class="g">G</b></button>
+      <button type="button" class="btn btn-ghost btn-block" data-demo-provider="Apple">متابعة عبر Apple <b></b></button>
+      <p class="center small muted">ليس لديك حساب؟ <a href="#signup" class="accent">إنشاء حساب</a></p>
+    </form>
+  </div>
+</section>
+
+<!-- ================= 3. SIGNUP ================= -->
+<section class="screen auth" id="signup">
+  <div class="auth-card">
+    <button class="lang-toggle" type="button" data-language-toggle aria-label="التبديل إلى الفرنسية">FR</button>
+    <a class="auth-brand" href="#home" aria-label="العودة إلى الرئيسية"><svg class="logo"><use href="#logo"/></svg><b>ExpedAssist</b><small>Mission Namib</small></a>
+    <h2>إنشاء حساب جديد</h2>
+    <p class="auth-note">حساب تجريبي محفوظ في هذا المتصفح فقط</p>
+    <form id="signupForm">
+      <label class="field"><svg class="ic"><use href="#i-user"/></svg><input id="signupName" type="text" autocomplete="name" placeholder="الاسم الكامل" required></label>
+      <label class="field"><svg class="ic"><use href="#i-mail"/></svg><input id="signupEmail" type="email" autocomplete="email" placeholder="البريد الإلكتروني" required></label>
+      <label class="field"><svg class="ic"><use href="#i-lock"/></svg><input id="signupPassword" type="password" autocomplete="new-password" minlength="8" placeholder="كلمة المرور" required><button type="button" class="eye"><svg class="ic"><use href="#i-eye"/></svg></button></label>
+      <label class="field"><svg class="ic"><use href="#i-lock"/></svg><input id="signupConfirmPassword" type="password" autocomplete="new-password" minlength="8" placeholder="تأكيد كلمة المرور" required><button type="button" class="eye"><svg class="ic"><use href="#i-eye"/></svg></button></label>
+      <button class="btn btn-primary btn-block" type="submit">إنشاء الحساب <svg class="ic"><use href="#i-arrow"/></svg></button>
+      <p class="center small muted">لديك حساب بالفعل؟ <a href="#login" class="accent">تسجيل الدخول</a></p>
+    </form>
+  </div>
+</section>
+
+<!-- ================= 4. PROFILE SETUP ================= -->
+<section class="screen auth" id="profile">
+  <div class="auth-card wide">
+    <button class="lang-toggle" type="button" data-language-toggle aria-label="التبديل إلى الفرنسية">FR</button>
+    <a class="auth-brand" href="#home" aria-label="العودة إلى الرئيسية"><svg class="logo"><use href="#logo"/></svg></a>
+    <h2>إعداد الملف الشخصي</h2>
+    <div class="stepper">
+      <div class="step active"><span>1</span><small>معلومات شخصية</small></div>
+      <div class="step"><span>2</span><small>المهمة</small></div>
+      <div class="step"><span>3</span><small>التفضيلات</small></div>
+    </div>
+    <form id="profileForm" class="profile-form">
+      <div class="avatar"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4.5" fill="#c9ccd3"/><path d="M3 22a9 9 0 0 1 18 0z" fill="#c9ccd3"/></svg><span class="cam"><svg class="ic"><use href="#i-lock"/></svg></span></div>
+      <div class="selects">
+        <label>نوع المستخدم</label>
+        <div class="select"><select name="role"><option value="explorer">مستكشف / باحث</option><option value="researcher">عالم</option><option value="support">مرشد</option></select><svg class="ic"><use href="#i-chev"/></svg></div>
+        <label>هدف المهمة</label>
+        <div class="select"><select name="goal"><option>استكشاف علمي</option><option>تدريب</option><option>بحث وإنقاذ</option></select><svg class="ic"><use href="#i-chev"/></svg></div>
+        <label>مدة المهمة</label>
+        <div class="select"><select name="duration"><option>121 يوم</option><option>60 يوم</option><option>30 يوم</option></select><svg class="ic"><use href="#i-cal"/></svg></div>
+      </div>
+      <button class="btn btn-primary btn-block">متابعة <svg class="ic"><use href="#i-arrow"/></svg></button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= APP SHELL (sidebar pages) ================= -->
+<div id="app" class="app">
+  <aside class="sidebar">
+    <div class="sidebar-head">
+      <a class="brand sm" href="#home" dir="ltr"><svg class="logo"><use href="#logo"/></svg><span><b>ExpedAssist</b><small>Mission Namib</small></span></a>
+      <button class="lang-toggle" type="button" data-language-toggle aria-label="التبديل إلى الفرنسية">FR</button>
+    </div>
+    <nav class="side-nav">
+      <a href="#dashboard"><svg class="ic"><use href="#i-home"/></svg>لوحة القيادة</a>
+      <a href="#health"><svg class="ic"><use href="#i-heart"/></svg>صحتي</a>
+      <a href="#environment"><svg class="ic"><use href="#i-cloud"/></svg>البيئة والطقس</a>
+      <a href="#map"><svg class="ic"><use href="#i-map"/></svg>الخريطة</a>
+      <a href="#robots"><svg class="ic"><use href="#i-robot"/></svg>الروبوتات</a>
+      <a href="#tasks"><svg class="ic"><use href="#i-tasks"/></svg>المهام</a>
+      <a href="#data"><svg class="ic"><use href="#i-data"/></svg>البيانات</a>
+      <a href="#notifications"><svg class="ic"><use href="#i-bell"/></svg>الإشعارات<i class="badge" id="notifBadge">3</i></a>
+      <a href="#emergency"><svg class="ic"><use href="#i-alert"/></svg>الطوارئ</a>
+      <a href="#" id="openMaluma" role="button"><svg class="ic"><use href="#i-spark"/></svg>المساعد معلومة</a>
+    </nav>
+    <button class="btn btn-dark btn-block" id="logoutButton" type="button"><svg class="ic"><use href="#i-user"/></svg>تسجيل الخروج</button>
+  </aside>
+
+  <main class="content">
+
+    <!-- 5. DASHBOARD -->
+    <section class="screen page" id="dashboard">
+      <div class="dash-hero">
+        <img class="scene" src="img/desert.jpg" alt=""><div class="hero-shade"></div>
+        <div class="dash-head">
+          <div><h2>مرحباً بك، <span id="explorerName" data-no-translate>المستكشف</span> <span class="wave">👋</span></h2><p class="muted">مهمة: "<span id="missionLabel">وحدي في ناميب</span>"</p></div>
+          <span class="date-pill">15 ديسمبر 2019</span>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><svg class="ic sun"><use href="#i-sun"/></svg><div><b class="big">70°C</b><small>المحسوسة 67°C</small></div></div>
+          <div class="stat col"><svg class="ic red"><use href="#i-heart"/></svg><b class="red">78 bpm</b><small>نبض القلب</small></div>
+          <div class="stat col"><svg class="ic blue"><use href="#i-drop"/></svg><b>62 %</b><small>الترطيب</small></div>
+          <div class="stat col"><svg class="ic green"><use href="#i-battery"/></svg><b>86 %</b><small>الطاقة</small></div>
+        </div>
+      </div>
+      <div class="dash-bottom">
+        <div class="card progress-card">
+          <div class="ring" id="missionProgress" style="--p:20"><span id="missionProgressValue">20%</span></div>
+          <div class="grow"><h3>تقدم المهمة</h3><p class="muted" id="missionTaskSummary">1 من 5 مهام اليوم</p><div class="bar"><i id="missionTaskBar" style="width:20%"></i></div></div>
+        </div>
+        <button type="button" class="card alert-card maluma-card" data-maluma-alert="heatsigns">
+          <svg class="ic warn"><use href="#i-spark"/></svg>
+          <div><h3>نصائح معلومة: الحرارة</h3><p>علامات ضربة الشمس وما يجب فعله، دون اتصال بالإنترنت.</p></div>
+        </button>
+        <a href="#emergency" class="card alert-card">
+          <svg class="ic warn"><use href="#i-alert"/></svg>
+          <div><h3>خطر ارتفاع الحرارة</h3><p>درجة الحرارة مرتفعة ومستوى الترطيب منخفض. ننصح بالراحة وشرب الماء.</p></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 6. HEALTH -->
+    <section class="screen page" id="health">
+      <h2 class="page-title">صحتي</h2>
+      <div class="health-grid">
+        <div class="metrics">
+          <div class="metric"><svg class="ic red"><use href="#i-heart"/></svg><div><small>نبض القلب</small><b class="orange">78 bpm</b></div></div>
+          <div class="metric"><svg class="ic orange"><use href="#i-thermo"/></svg><div><small>درجة الحرارة</small><b class="orange">37,3 °C</b></div></div>
+          <div class="metric"><svg class="ic blue"><use href="#i-drop"/></svg><div><small>مستوى الترطيب</small><b class="orange">62 %</b></div></div>
+          <div class="metric"><svg class="ic blue"><use href="#i-tired"/></svg><div><small>مستوى التعب</small><b class="orange">متوسط</b></div></div>
+        </div>
+        <div class="body-wrap">
+          <img class="body" src="img/body.png" alt="">
+        </div>
+      </div>
+      <div class="card alert-card wide">
+        <svg class="ic warn"><use href="#i-alert"/></svg>
+        <div><h3>خطر حراري</h3><p>مؤشرات ارتفاع حرارة الجسم. خفف النشاط واشرب الماء.</p></div>
+      </div>
+    </section>
+
+    <!-- 7. ENVIRONMENT -->
+    <section class="screen page" id="environment">
+      <h2 class="page-title">البيئة والطقس</h2>
+      <div class="tabs" data-tabs>
+        <button class="active">الطقس</button><button>الرياح</button><button>الرطوبة</button><button>التوقعات</button>
+      </div>
+      <div class="env-hero">
+        <img class="scene" src="img/desert.jpg" alt=""><div class="hero-shade light"></div>
+        <div class="env-temp"><svg class="ic sun xl"><use href="#i-sun"/></svg><div><b>70°C</b><small>المحسوسة 67°C</small></div></div>
+        <div class="env-side">
+          <div class="mini"><svg class="ic"><use href="#i-wind"/></svg><div><small>الرياح</small><b>32 km/h</b></div></div>
+          <div class="mini"><svg class="ic blue"><use href="#i-drop"/></svg><div><small>الرطوبة</small><b>8 %</b></div></div>
+          <div class="mini"><svg class="ic"><use href="#i-press"/></svg><div><small>الضغط</small><b>1012 hPa</b></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. MAP -->
+    <section class="screen page" id="map">
+      <h2 class="page-title">الخريطة والموقع</h2>
+      <div class="map-box">
+        <img class="terrain" src="img/map.jpg" alt="">
+        <svg class="terrain" viewBox="0 0 400 300" preserveAspectRatio="none"><path d="M80 245 C120 200 170 210 200 170 S260 120 300 70" fill="none" stroke="#ffb43a" stroke-width="4" stroke-dasharray="3 9" stroke-linecap="round"/></svg>
+        <div class="map-tools">
+          <button><svg class="ic"><use href="#i-nav"/></svg></button>
+          <button><svg class="ic"><use href="#i-layers"/></svg></button>
+          <button><svg class="ic"><use href="#i-plus"/></svg></button>
+          <button><svg class="ic"><use href="#i-minus"/></svg></button>
+        </div>
+        <svg class="map-pin"><use href="#i-pin"/></svg>
+        <span class="flag">⚑</span>
+        <div class="camp"><svg class="ic warn"><use href="#i-alert"/></svg><div><b>المخيم الرئيسي</b><small>(0 km)</small></div></div>
+        <div class="map-info">
+          <div><small>موقعي</small><b dir="ltr">S 24.472°<br>E 16.705°</b></div>
+          <div><small>المسافة</small><b>12,4 km</b></div>
+          <div><small>الارتفاع</small><b>835 m</b></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. ROBOTS -->
+    <section class="screen page" id="robots">
+      <h2 class="page-title">الروبوتات والطائرات</h2>
+      <div class="tabs robot-tabs" data-tabs>
+        <button class="active" data-robot="QrX16">QrX16 (مهمة لوجيستيك)</button><button data-robot="CH2019">CH2019 (مراقبة)</button>
+      </div>
+      <div class="robot-card">
+        <div class="robot-name"><h3 id="robotName">QrX16</h3><p><i class="dot"></i> جاهز · متصل</p></div>
+        <img class="rover" src="img/rover.png" alt="QrX16">
+        <div class="robot-stats">
+          <div><svg class="ic green"><use href="#i-battery"/></svg><small>البطارية</small><b>86 %</b></div>
+          <div><svg class="ic green"><use href="#i-signal"/></svg><small>الاتصال</small><b>جيد</b></div>
+          <div><svg class="ic"><use href="#i-refresh"/></svg><small>الحمولة</small><b>42 / 70 kg</b></div>
+        </div>
+        <div class="row-gap">
+          <button class="btn btn-primary grow" id="robotCtrl"><svg class="ic"><use href="#i-pad"/></svg> التحكم في الروبوت</button>
+          <button class="btn btn-dark">تقرير الحالة</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. TASKS -->
+    <section class="screen page" id="tasks">
+      <h2 class="page-title">المهام وقائمة التحقق</h2>
+      <div class="card">
+        <div class="row-between"><span><b id="taskCount">1 / 5</b> اليوم</span><b id="taskPct">20%</b></div>
+        <div class="bar"><i id="taskBar" style="width:20%"></i></div>
+        <ul class="checklist" id="checklist">
+          <li class="done" role="checkbox" tabindex="0" aria-checked="true"><span class="box"></span>تحقق من المعدات</li>
+          <li role="checkbox" tabindex="0" aria-checked="false"><span class="box"></span>تجهيز الروبوت QrX16</li>
+          <li role="checkbox" tabindex="0" aria-checked="false"><span class="box"></span>مراجعة مخزون الماء والطاقة</li>
+          <li role="checkbox" tabindex="0" aria-checked="false"><span class="box"></span>تسجيل ملاحظات بيئية</li>
+          <li role="checkbox" tabindex="0" aria-checked="false"><span class="box"></span>إرسال التقرير اليومي</li>
+        </ul>
+        <form class="task-form" id="taskForm">
+          <label for="taskName">إضافة مهمة جديدة</label>
+          <div class="task-input-row">
+            <input id="taskName" type="text" maxlength="100" placeholder="اكتب اسم المهمة" required>
+            <button class="btn btn-primary" type="submit"><svg class="ic"><use href="#i-plus"/></svg>إضافة</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 11. DATA -->
+    <section class="screen page" id="data">
+      <h2 class="page-title">التقارير والبيانات</h2>
+      <div class="card">
+        <div class="legend"><span><i class="lg orange"></i>الترطيب (%)</span><span><i class="lg blue"></i>درجة الحرارة</span></div>
+        <svg class="chart" id="chart" viewBox="0 0 320 180"></svg>
+        <div class="data-tiles">
+          <div><small>T° max</small><b><svg class="ic red"><use href="#i-thermo"/></svg>70°C</b></div>
+          <div><small>ترطيب</small><b><svg class="ic blue"><use href="#i-drop"/></svg>62 %</b></div>
+          <div><small>طاقة</small><b><svg class="ic green"><use href="#i-drop"/></svg>86 %</b></div>
+        </div>
+        <button class="btn btn-outline btn-block" id="genReport"><svg class="ic"><use href="#i-download"/></svg> توليد تقرير المهمة</button>
+      </div>
+    </section>
+
+    <!-- 12. NOTIFICATIONS -->
+    <section class="screen page" id="notifications">
+      <div class="row-between"><h2 class="page-title">الإشعارات</h2><span class="muted small"><svg class="ic"><use href="#i-bell"/></svg> إشعارات</span></div>
+      <div class="chips" id="notifFilter">
+        <button class="active" data-f="all">الكل</button><button data-f="safety">أمني</button><button data-f="env">بيئي</button><button data-f="health">صحي</button><button data-f="task">المهمة</button>
+      </div>
+      <ul class="notif-list" id="notifList">
+        <li data-t="safety"><span class="time">09:32</span><div><b>تحذير: حرارة مرتفعة</b><small>درجة الحرارة المحسوسة (67°C)</small></div><svg class="ic warn"><use href="#i-alert"/></svg></li>
+        <li data-t="task"><span class="time">08:10</span><div><b>تم فحص الروبوت QrX16</b><small>جميع الأنظمة تعمل بشكل جيد.</small></div><svg class="ic ok"><use href="#i-check"/></svg></li>
+        <li data-t="env"><span class="time">07:45</span><div><b>تغير في حالة الطقس</b><small>زيادة سرعة الرياح إلى 32 km/h.</small></div><svg class="ic blue"><use href="#i-cloud"/></svg></li>
+      </ul>
+      <button class="clear-all" id="clearAll"><svg class="ic"><use href="#i-trash"/></svg> مسح الكل</button>
+    </section>
+
+    <!-- 13. EMERGENCY -->
+    <section class="screen page emergency" id="emergency">
+      <div class="em-head"><svg class="ic em-ic"><use href="#i-alert"/></svg><h2>حالة طارئة</h2><p>تم رصد كارثة محتملة</p></div>
+      <div class="storm">
+        <img class="scene" src="img/storm.jpg" alt="">
+        <div class="storm-txt"><b>عاصفة رملية شديدة</b><small>الوصول خلال: 12 دقيقة</small></div>
+      </div>
+      <div class="emergency-tools maluma-tools">
+        <h3>مساعد معلومة (يعمل دون إنترنت)</h3>
+        <div class="row-gap">
+          <button class="btn btn-outline" type="button" data-maluma-alert="sand"><svg class="ic"><use href="#i-spark"/></svg> ماذا أفعل أثناء العاصفة الرملية؟</button>
+          <button class="btn btn-outline" type="button" data-maluma-alert="sos"><svg class="ic"><use href="#i-spark"/></svg> كيف أطلب النجدة؟</button>
+          <button class="btn btn-outline" type="button" data-maluma-alert="lost"><svg class="ic"><use href="#i-spark"/></svg> أنا تائه</button>
+        </div>
+      </div>
+      <div class="emergency-tools">
+        <h3>إعدادات الوصول</h3>
+        <button class="btn btn-outline" id="assistModeToggle" type="button" aria-pressed="false">
+          <svg class="ic"><use href="#i-eye"/></svg> <span id="assistModeLabel">وضع القفازات والتباين العالي: متوقف</span>
+        </button>
+      </div>
+      <div class="connection-panel">
+        <div class="connection-status" id="connectionStatus" data-state="online" role="status" aria-live="polite">
+          <span class="connection-dot"></span>
+          <span id="connectionLabel">متصل بالشبكة</span>
+        </div>
+        <div class="connection-options" role="group" aria-label="حالة الاتصال">
+          <button type="button" data-connection="online" aria-pressed="true">متصل</button>
+          <button type="button" data-connection="satellite" aria-pressed="false">قمر صناعي</button>
+          <button type="button" data-connection="offline" aria-pressed="false">بلا اتصال</button>
+        </div>
+      </div>
+      <h3 class="center">الإجراءات الموصى بها</h3>
+      <ul class="actions" id="emergencyActions">
+        <li><button type="button" class="action-check" data-action="shelter" role="checkbox" aria-checked="false"><span class="tick"></span>اتجه فوراً إلى المخيم أو منطقة آمنة.</button></li>
+        <li><button type="button" class="action-check" data-action="secure" role="checkbox" aria-checked="false"><span class="tick"></span>ثبت المعدات وتغطيتها.</button></li>
+        <li><button type="button" class="action-check" data-action="support" role="checkbox" aria-checked="false"><span class="tick"></span>تواصل مع فريق الدعم.</button></li>
+      </ul>
+      <button class="btn btn-sos btn-block" id="sosBtn"><svg class="ic"><use href="#i-sos"/></svg> إرسال نداء استغاثة (SOS)</button>
+      <div class="row-gap">
+        <button class="btn btn-red-outline grow" id="satelliteButton" type="button"><svg class="ic"><use href="#i-sat"/></svg> تواصل عبر القمر الصناعي</button>
+        <button class="btn btn-red-outline grow" id="copyCoordinates" type="button"><svg class="ic"><use href="#i-pin"/></svg> نسخ الإحداثيات</button>
+        <button class="btn btn-red-outline grow" id="shareCoordinates" type="button"><svg class="ic"><use href="#i-nav"/></svg> مشاركة الموقع</button>
+      </div>
+      <div class="gps"><svg class="ic"><use href="#i-pin"/></svg><span id="emergencyCoordinates" dir="ltr">S 24.472° | E 16.705°</span><span class="gps-connection" id="gpsConnectionLabel">متصل</span></div>
+      <p class="muted small">الإحداثيات المعروضة ثابتة للعرض التجريبي، وليست موقعاً حياً.</p>
+      <section class="event-log" aria-labelledby="eventLogTitle">
+        <div class="row-between">
+          <div><h3 id="eventLogTitle">سجل أحداث الطوارئ</h3><p class="muted small">يُحفظ هذا السجل محلياً في هذا المتصفح.</p></div>
+          <button class="btn btn-outline" id="downloadIncidentReport" type="button"><svg class="ic"><use href="#i-download"/></svg> تنزيل تقرير الحادث</button>
+        </div>
+        <ol id="emergencyEventList" class="event-list" aria-live="polite"></ol>
+      </section>
+    </section>
+
+  </main>
+</div>
+
+<!-- ================= USER JOURNEY ================= -->
+<section class="screen" id="journey">
+  <div class="journey">
+    <button class="lang-toggle" type="button" data-language-toggle aria-label="التبديل إلى الفرنسية">FR</button>
+    <div class="journey-title">رحلة المستخدم في الموقع<small>(الترتيب المقترح)</small></div>
+    <div class="journey-steps" id="journeySteps"></div>
+  </div>
+</section>
+
+<div class="toast" id="toast"></div>
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-analytics.js";
+  import { getFirestore, collection, addDoc } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyCC0DaL1FkPzhda3UTrKW0z_ubnFcKIK9w",
+    authDomain: "explorer-2b522.firebaseapp.com",
+    projectId: "explorer-2b522",
+    storageBucket: "explorer-2b522.firebasestorage.app",
+    messagingSenderId: "179457479802",
+    appId: "1:179457479802:web:711f791324be6e8b9257c3",
+    measurementId: "G-CZ9E59NNVF"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+  const db = getFirestore(app);
+  window.sendSOS = async function () {
+    try {
+      await addDoc(collection(db, "sos_alerts"), {
+        lat: -24.472,
+        lng: 16.705,
+        type: "sandstorm",
+        time: new Date()
+      });
+      alert("تم إرسال نداء الاستغاثة");
+    } catch (e) {
+      console.error(e);
+      alert("فشل الإرسال");
+    }
+  };
+</script>
+<script src="maluma/embed.js" data-color="#ff9a1f" data-theme="dark"></script>
+<script src="data.js"></script>
+<script src="app.js?v=20261202-admin-integration"></script>
+</body>
+</html>
